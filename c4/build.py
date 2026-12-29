@@ -6,13 +6,13 @@
 #
 #   python3 -I ports/postgres/c4/build.py --src ports/postgres --work .postgres/gcc \
 #       --compiler gcc --cc "c4-elf-gcc -Os ..." --rlink ./c4rlink32 --libc LIBC.c4s \
-#       [--libgcc DIR] [--jobs N]
+#       [--libgcc DIR] [--jobs N] [--stage DIR]
 #
 # The tree it compiles is WORK/src: PostgreSQL's sources as links, with C4IX's configure
 # headers (c4/config), the files a build generates with perl, bison and flex (c4/gen, the
 # host build's; they do not depend on the word size) and configure's links put in as copies.
-# Objects go to WORK/obj, programs to WORK/bin (NAME.c4r). Prints one line a failure and a
-# summary; exits non-zero if a unit or a link fails.
+# Objects go to WORK/obj, programs to WORK/bin (NAME.c4r); --stage lays out the install
+# (below). Prints one line a failure and a summary; exits non-zero if a unit or a link fails.
 import argparse, concurrent.futures, json, os, shlex, shutil, subprocess, sys
 
 ap = argparse.ArgumentParser()
@@ -24,6 +24,7 @@ ap.add_argument('--rlink', required=True)
 ap.add_argument('--libc', required=True)
 ap.add_argument('--libgcc', default='')
 ap.add_argument('--jobs', type=int, default=os.cpu_count() or 2)
+ap.add_argument('--stage', default='')
 a = ap.parse_args()
 
 SRC = os.path.abspath(a.src)
@@ -139,4 +140,24 @@ for prog, v in sorted(J['plan'].items()):
         lbad.append(name)
         print('LINK FAIL %s :: %s' % (name, ' | '.join(r.stdout.splitlines()[:4])))
 print('postgres: %d programs, %d failed' % (len(J['plan']), len(lbad)))
+
+# ---- the install ------------------------------------------------------------------------------
+# --stage DIR: what C4IX's /usr/pgsql holds (pg_config_paths.h; PostgreSQL finds share and lib
+# beside bin, wherever bin is): bin, the programs; share, the host build's install of it
+# (c4/share: postgres.bki, the time zones zic compiled, the SQL and samples); lib, a file for
+# each module postgres has folded in, as its loader looks for MODULE.so before it asks for it
+# (C4IX's dlopen answers from postgres's own table, c4/mkdltab.py)
+if a.stage and not bad and not lbad:
+    D = os.path.abspath(a.stage)
+    shutil.rmtree(D, ignore_errors=True)
+    os.makedirs(os.path.join(D, 'bin'))
+    for prog in sorted(J['plan']):
+        name = os.path.basename(prog)
+        shutil.copyfile(os.path.join(B, name + '.c4r'), os.path.join(D, 'bin', name))
+        os.chmod(os.path.join(D, 'bin', name), 0o755)
+    shutil.copytree(os.path.join(C4, 'share'), os.path.join(D, 'share'))
+    os.makedirs(os.path.join(D, 'lib'))
+    for m in sorted(J['plan']['src/backend/postgres'].get('modules', {})):
+        open(os.path.join(D, 'lib', os.path.basename(m) + '.so'), 'w').close()
+    print('postgres: staged in %s' % a.stage)
 sys.exit(1 if bad or lbad else 0)

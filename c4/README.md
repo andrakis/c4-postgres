@@ -14,14 +14,19 @@ target (C4's plan-gccpkg: the default), or with C4's own compiler c4lc.
 | path | what |
 |---|---|
 | `c4/config` | The headers PostgreSQL's `configure` wrote **inside C4IX** (`--with-template=linux --without-readline --without-zlib --without-icu --disable-spinlocks --disable-atomics`): `pg_config.h`, `pg_config_ext.h`, `ecpg_config.h`. |
-| `c4/gen` | What PostgreSQL's build makes with perl, bison and flex: the parsers and scanners, the catalog headers, `fmgroids.h` and the rest. They come from a build of the same release on a Linux host, and do not depend on the word size. A C4 build needs none of those tools. |
+| `c4/gen` | What PostgreSQL's build makes with perl, bison and flex: the parsers and scanners, the catalog headers, `fmgroids.h` and the rest. They come from a build of the same release on a Linux host, and do not depend on the word size. A C4 build needs none of those tools. `pg_config_paths.h` says `/usr/pgsql`, where C4IX's package puts it. |
+| `c4/share` | What that build installs in `share`: the catalog (`postgres.bki`), the time zones `zic` compiled, the SQL scripts and the samples. |
 | `c4/plan` | PostgreSQL's own build, replayed: `units.tsv` has each unit's directory, source and flags, and `links.json` the programs, archives and modules. `srclinks.txt` lists the links its `make` puts in the tree. In `units.tsv`, `VAL_CC`, `VAL_CFLAGS` and `VAL_LDFLAGS`, which `pg_config` reports, are filled in by the build. |
-| `c4/build.py` | The build: the tree (the sources as links, with the above as copies), the units, and the programs, linked by C4's `c4rlink32` against C4IX's shared libc. |
+| `c4/build.py` | The build: the tree (the sources as links, with the above as copies), the units, and the programs, linked by C4's `c4rlink32` against C4IX's shared libc; `--stage DIR` lays out the install (`bin`, `share`, and in `lib` a file for each module folded into `postgres`). |
+| `c4.mk` | This port's part of C4's Makefile: `make postgres-built` stages the package's `/usr/pgsql`, `make test-postgres` tests it, `make test-postgres-c4lc` the same built by c4lc (`PG_COMPILER=c4lc` packages that one). |
 | `c4/mkdltab.py` | The modules PostgreSQL loads with `dlopen` (plpgsql, the snowball dictionaries, the encoding conversions, ...) are linked into `postgres` itself. This writes their table for C4IX's libc (`__c4ix_dlregister`). |
 | `c4/pqexp.c` | libpq's three exported encoding names: C4's programs link libpq and libpgcommon statically, where both copies would clash. |
-| `c4/tests` | `test-postgres.sh`: initdb, a server, `psql`, regression batch A (21 tests) and a short `pgbench` in 32-bit C4IX on C4's `c4pc-host`, and `pg-run.sh`, what C4IX runs. |
+| `c4/tests` | `test-postgres.sh`: an install's initdb, a server, `psql`, regression batch A (21 tests, from `src/test/regress`) and a short `pgbench` in 32-bit C4IX on C4's `c4pc-host`, and `pg-run.sh`, what C4IX runs. |
 
-## Results (2026-12-29, gcc -Os)
+In C4IX it is a package, `pkg install postgres`, not part of the base system: the server and its
+tools in `/usr/pgsql/bin`.
+
+## Results (2026-12-30, gcc -Os)
 
 All 1,067 units and the nine programs build; `postgres` is 30.9 MB. In 32-bit C4IX, `initdb`, the
 server, `psql` and all 21 tests of regression batch A pass, and `pgbench` runs with no failed
