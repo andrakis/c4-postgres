@@ -1,0 +1,1065 @@
+contrib/spi/autoinc.o	contrib/spi	autoinc.c	-D	REFINT_VERBOSE	-I	.	-I	.	-I	../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_autoinc	-D	_PG_init=_PG_init_autoinc
+contrib/spi/insert_username.o	contrib/spi	insert_username.c	-D	REFINT_VERBOSE	-I	.	-I	.	-I	../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_insert_username	-D	_PG_init=_PG_init_insert_username
+contrib/spi/moddatetime.o	contrib/spi	moddatetime.c	-D	REFINT_VERBOSE	-I	.	-I	.	-I	../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_moddatetime	-D	_PG_init=_PG_init_moddatetime
+contrib/spi/refint.o	contrib/spi	refint.c	-D	REFINT_VERBOSE	-I	.	-I	.	-I	../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_refint	-D	_PG_init=_PG_init_refint
+src/backend/access/brin/brin.o	src/backend/access/brin	brin.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/brin/brin_bloom.o	src/backend/access/brin	brin_bloom.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/brin/brin_inclusion.o	src/backend/access/brin	brin_inclusion.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/brin/brin_minmax.o	src/backend/access/brin	brin_minmax.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/brin/brin_minmax_multi.o	src/backend/access/brin	brin_minmax_multi.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/brin/brin_pageops.o	src/backend/access/brin	brin_pageops.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/brin/brin_revmap.o	src/backend/access/brin	brin_revmap.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/brin/brin_tuple.o	src/backend/access/brin	brin_tuple.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/brin/brin_validate.o	src/backend/access/brin	brin_validate.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/brin/brin_xlog.o	src/backend/access/brin	brin_xlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/attmap.o	src/backend/access/common	attmap.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/bufmask.o	src/backend/access/common	bufmask.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/detoast.o	src/backend/access/common	detoast.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/heaptuple.o	src/backend/access/common	heaptuple.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/indextuple.o	src/backend/access/common	indextuple.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/printsimple.o	src/backend/access/common	printsimple.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/printtup.o	src/backend/access/common	printtup.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/relation.o	src/backend/access/common	relation.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/reloptions.o	src/backend/access/common	reloptions.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/scankey.o	src/backend/access/common	scankey.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/session.o	src/backend/access/common	session.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/syncscan.o	src/backend/access/common	syncscan.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/tidstore.o	src/backend/access/common	tidstore.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/toast_compression.o	src/backend/access/common	toast_compression.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/toast_internals.o	src/backend/access/common	toast_internals.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/tupconvert.o	src/backend/access/common	tupconvert.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/common/tupdesc.o	src/backend/access/common	tupdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginarrayproc.o	src/backend/access/gin	ginarrayproc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginbtree.o	src/backend/access/gin	ginbtree.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginbulk.o	src/backend/access/gin	ginbulk.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/gindatapage.o	src/backend/access/gin	gindatapage.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginentrypage.o	src/backend/access/gin	ginentrypage.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginfast.o	src/backend/access/gin	ginfast.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginget.o	src/backend/access/gin	ginget.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/gininsert.o	src/backend/access/gin	gininsert.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginlogic.o	src/backend/access/gin	ginlogic.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginpostinglist.o	src/backend/access/gin	ginpostinglist.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginscan.o	src/backend/access/gin	ginscan.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginutil.o	src/backend/access/gin	ginutil.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginvacuum.o	src/backend/access/gin	ginvacuum.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginvalidate.o	src/backend/access/gin	ginvalidate.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gin/ginxlog.o	src/backend/access/gin	ginxlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gist.o	src/backend/access/gist	gist.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistbuild.o	src/backend/access/gist	gistbuild.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistbuildbuffers.o	src/backend/access/gist	gistbuildbuffers.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistget.o	src/backend/access/gist	gistget.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistproc.o	src/backend/access/gist	gistproc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistscan.o	src/backend/access/gist	gistscan.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistsplit.o	src/backend/access/gist	gistsplit.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistutil.o	src/backend/access/gist	gistutil.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistvacuum.o	src/backend/access/gist	gistvacuum.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistvalidate.o	src/backend/access/gist	gistvalidate.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/gist/gistxlog.o	src/backend/access/gist	gistxlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hash.o	src/backend/access/hash	hash.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hash_xlog.o	src/backend/access/hash	hash_xlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hashfunc.o	src/backend/access/hash	hashfunc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hashinsert.o	src/backend/access/hash	hashinsert.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hashovfl.o	src/backend/access/hash	hashovfl.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hashpage.o	src/backend/access/hash	hashpage.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hashsearch.o	src/backend/access/hash	hashsearch.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hashsort.o	src/backend/access/hash	hashsort.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hashutil.o	src/backend/access/hash	hashutil.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/hash/hashvalidate.o	src/backend/access/hash	hashvalidate.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/heap/heapam.o	src/backend/access/heap	heapam.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/heap/heapam_handler.o	src/backend/access/heap	heapam_handler.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/heap/heapam_visibility.o	src/backend/access/heap	heapam_visibility.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/heap/heaptoast.o	src/backend/access/heap	heaptoast.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/heap/hio.o	src/backend/access/heap	hio.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/heap/pruneheap.o	src/backend/access/heap	pruneheap.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/heap/rewriteheap.o	src/backend/access/heap	rewriteheap.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/heap/vacuumlazy.o	src/backend/access/heap	vacuumlazy.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/heap/visibilitymap.o	src/backend/access/heap	visibilitymap.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/index/amapi.o	src/backend/access/index	amapi.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/index/amvalidate.o	src/backend/access/index	amvalidate.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/index/genam.o	src/backend/access/index	genam.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/index/indexam.o	src/backend/access/index	indexam.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtcompare.o	src/backend/access/nbtree	nbtcompare.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtdedup.o	src/backend/access/nbtree	nbtdedup.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtinsert.o	src/backend/access/nbtree	nbtinsert.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtpage.o	src/backend/access/nbtree	nbtpage.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtree.o	src/backend/access/nbtree	nbtree.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtsearch.o	src/backend/access/nbtree	nbtsearch.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtsort.o	src/backend/access/nbtree	nbtsort.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtsplitloc.o	src/backend/access/nbtree	nbtsplitloc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtutils.o	src/backend/access/nbtree	nbtutils.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtvalidate.o	src/backend/access/nbtree	nbtvalidate.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/nbtree/nbtxlog.o	src/backend/access/nbtree	nbtxlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/brindesc.o	src/backend/access/rmgrdesc	brindesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/clogdesc.o	src/backend/access/rmgrdesc	clogdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/committsdesc.o	src/backend/access/rmgrdesc	committsdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/dbasedesc.o	src/backend/access/rmgrdesc	dbasedesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/genericdesc.o	src/backend/access/rmgrdesc	genericdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/gindesc.o	src/backend/access/rmgrdesc	gindesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/gistdesc.o	src/backend/access/rmgrdesc	gistdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/hashdesc.o	src/backend/access/rmgrdesc	hashdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/heapdesc.o	src/backend/access/rmgrdesc	heapdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/logicalmsgdesc.o	src/backend/access/rmgrdesc	logicalmsgdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/mxactdesc.o	src/backend/access/rmgrdesc	mxactdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/nbtdesc.o	src/backend/access/rmgrdesc	nbtdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/relmapdesc.o	src/backend/access/rmgrdesc	relmapdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/replorigindesc.o	src/backend/access/rmgrdesc	replorigindesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/rmgrdesc_utils.o	src/backend/access/rmgrdesc	rmgrdesc_utils.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/seqdesc.o	src/backend/access/rmgrdesc	seqdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/smgrdesc.o	src/backend/access/rmgrdesc	smgrdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/spgdesc.o	src/backend/access/rmgrdesc	spgdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/standbydesc.o	src/backend/access/rmgrdesc	standbydesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/tblspcdesc.o	src/backend/access/rmgrdesc	tblspcdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/xactdesc.o	src/backend/access/rmgrdesc	xactdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/rmgrdesc/xlogdesc.o	src/backend/access/rmgrdesc	xlogdesc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/sequence/sequence.o	src/backend/access/sequence	sequence.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgdoinsert.o	src/backend/access/spgist	spgdoinsert.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spginsert.o	src/backend/access/spgist	spginsert.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgkdtreeproc.o	src/backend/access/spgist	spgkdtreeproc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgproc.o	src/backend/access/spgist	spgproc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgquadtreeproc.o	src/backend/access/spgist	spgquadtreeproc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgscan.o	src/backend/access/spgist	spgscan.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgtextproc.o	src/backend/access/spgist	spgtextproc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgutils.o	src/backend/access/spgist	spgutils.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgvacuum.o	src/backend/access/spgist	spgvacuum.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgvalidate.o	src/backend/access/spgist	spgvalidate.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/spgist/spgxlog.o	src/backend/access/spgist	spgxlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/table/table.o	src/backend/access/table	table.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/table/tableam.o	src/backend/access/table	tableam.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/table/tableamapi.o	src/backend/access/table	tableamapi.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/table/toast_helper.o	src/backend/access/table	toast_helper.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/tablesample/bernoulli.o	src/backend/access/tablesample	bernoulli.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/tablesample/system.o	src/backend/access/tablesample	system.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/tablesample/tablesample.o	src/backend/access/tablesample	tablesample.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/clog.o	src/backend/access/transam	clog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/commit_ts.o	src/backend/access/transam	commit_ts.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/generic_xlog.o	src/backend/access/transam	generic_xlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/multixact.o	src/backend/access/transam	multixact.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/parallel.o	src/backend/access/transam	parallel.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/rmgr.o	src/backend/access/transam	rmgr.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/slru.o	src/backend/access/transam	slru.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/subtrans.o	src/backend/access/transam	subtrans.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/timeline.o	src/backend/access/transam	timeline.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/transam.o	src/backend/access/transam	transam.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/twophase.o	src/backend/access/transam	twophase.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/twophase_rmgr.o	src/backend/access/transam	twophase_rmgr.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/varsup.o	src/backend/access/transam	varsup.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xact.o	src/backend/access/transam	xact.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xlog.o	src/backend/access/transam	xlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xlogarchive.o	src/backend/access/transam	xlogarchive.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xlogbackup.o	src/backend/access/transam	xlogbackup.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xlogfuncs.o	src/backend/access/transam	xlogfuncs.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xloginsert.o	src/backend/access/transam	xloginsert.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xlogprefetcher.o	src/backend/access/transam	xlogprefetcher.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xlogreader.o	src/backend/access/transam	xlogreader.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xlogrecovery.o	src/backend/access/transam	xlogrecovery.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xlogstats.o	src/backend/access/transam	xlogstats.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/access/transam/xlogutils.o	src/backend/access/transam	xlogutils.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/archive/shell_archive.o	src/backend/archive	shell_archive.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/backup_manifest.o	src/backend/backup	backup_manifest.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup.o	src/backend/backup	basebackup.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_copy.o	src/backend/backup	basebackup_copy.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_gzip.o	src/backend/backup	basebackup_gzip.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_incremental.o	src/backend/backup	basebackup_incremental.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_lz4.o	src/backend/backup	basebackup_lz4.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_progress.o	src/backend/backup	basebackup_progress.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_server.o	src/backend/backup	basebackup_server.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_sink.o	src/backend/backup	basebackup_sink.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_target.o	src/backend/backup	basebackup_target.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_throttle.o	src/backend/backup	basebackup_throttle.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/basebackup_zstd.o	src/backend/backup	basebackup_zstd.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/walsummary.o	src/backend/backup	walsummary.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/backup/walsummaryfuncs.o	src/backend/backup	walsummaryfuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/bootstrap/bootparse.o	src/backend/bootstrap	bootparse.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/bootstrap/bootscanner.o	src/backend/bootstrap	bootscanner.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/bootstrap/bootstrap.o	src/backend/bootstrap	bootstrap.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/aclchk.o	src/backend/catalog	aclchk.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/catalog.o	src/backend/catalog	catalog.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/dependency.o	src/backend/catalog	dependency.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/heap.o	src/backend/catalog	heap.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/index.o	src/backend/catalog	index.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/indexing.o	src/backend/catalog	indexing.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/namespace.o	src/backend/catalog	namespace.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/objectaccess.o	src/backend/catalog	objectaccess.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/objectaddress.o	src/backend/catalog	objectaddress.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/partition.o	src/backend/catalog	partition.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_aggregate.o	src/backend/catalog	pg_aggregate.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_attrdef.o	src/backend/catalog	pg_attrdef.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_cast.o	src/backend/catalog	pg_cast.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_class.o	src/backend/catalog	pg_class.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_collation.o	src/backend/catalog	pg_collation.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_constraint.o	src/backend/catalog	pg_constraint.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_conversion.o	src/backend/catalog	pg_conversion.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_db_role_setting.o	src/backend/catalog	pg_db_role_setting.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_depend.o	src/backend/catalog	pg_depend.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_enum.o	src/backend/catalog	pg_enum.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_inherits.o	src/backend/catalog	pg_inherits.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_largeobject.o	src/backend/catalog	pg_largeobject.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_namespace.o	src/backend/catalog	pg_namespace.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_operator.o	src/backend/catalog	pg_operator.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_parameter_acl.o	src/backend/catalog	pg_parameter_acl.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_proc.o	src/backend/catalog	pg_proc.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_publication.o	src/backend/catalog	pg_publication.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_range.o	src/backend/catalog	pg_range.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_shdepend.o	src/backend/catalog	pg_shdepend.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_subscription.o	src/backend/catalog	pg_subscription.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/pg_type.o	src/backend/catalog	pg_type.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/storage.o	src/backend/catalog	storage.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/catalog/toasting.o	src/backend/catalog	toasting.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/aggregatecmds.o	src/backend/commands	aggregatecmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/alter.o	src/backend/commands	alter.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/amcmds.o	src/backend/commands	amcmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/analyze.o	src/backend/commands	analyze.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/async.o	src/backend/commands	async.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/cluster.o	src/backend/commands	cluster.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/collationcmds.o	src/backend/commands	collationcmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/comment.o	src/backend/commands	comment.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/constraint.o	src/backend/commands	constraint.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/conversioncmds.o	src/backend/commands	conversioncmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/copy.o	src/backend/commands	copy.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/copyfrom.o	src/backend/commands	copyfrom.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/copyfromparse.o	src/backend/commands	copyfromparse.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/copyto.o	src/backend/commands	copyto.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/createas.o	src/backend/commands	createas.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/dbcommands.o	src/backend/commands	dbcommands.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/define.o	src/backend/commands	define.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/discard.o	src/backend/commands	discard.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/dropcmds.o	src/backend/commands	dropcmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/event_trigger.o	src/backend/commands	event_trigger.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/explain.o	src/backend/commands	explain.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/extension.o	src/backend/commands	extension.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/foreigncmds.o	src/backend/commands	foreigncmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/functioncmds.o	src/backend/commands	functioncmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/indexcmds.o	src/backend/commands	indexcmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/lockcmds.o	src/backend/commands	lockcmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/matview.o	src/backend/commands	matview.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/opclasscmds.o	src/backend/commands	opclasscmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/operatorcmds.o	src/backend/commands	operatorcmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/policy.o	src/backend/commands	policy.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/portalcmds.o	src/backend/commands	portalcmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/prepare.o	src/backend/commands	prepare.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/proclang.o	src/backend/commands	proclang.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/publicationcmds.o	src/backend/commands	publicationcmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/schemacmds.o	src/backend/commands	schemacmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/seclabel.o	src/backend/commands	seclabel.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/sequence.o	src/backend/commands	sequence.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/statscmds.o	src/backend/commands	statscmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/subscriptioncmds.o	src/backend/commands	subscriptioncmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/tablecmds.o	src/backend/commands	tablecmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/tablespace.o	src/backend/commands	tablespace.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/trigger.o	src/backend/commands	trigger.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/tsearchcmds.o	src/backend/commands	tsearchcmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/typecmds.o	src/backend/commands	typecmds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/user.o	src/backend/commands	user.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/vacuum.o	src/backend/commands	vacuum.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/vacuumparallel.o	src/backend/commands	vacuumparallel.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/variable.o	src/backend/commands	variable.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/commands/view.o	src/backend/commands	view.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execAmi.o	src/backend/executor	execAmi.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execAsync.o	src/backend/executor	execAsync.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execCurrent.o	src/backend/executor	execCurrent.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execExpr.o	src/backend/executor	execExpr.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execExprInterp.o	src/backend/executor	execExprInterp.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execGrouping.o	src/backend/executor	execGrouping.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execIndexing.o	src/backend/executor	execIndexing.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execJunk.o	src/backend/executor	execJunk.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execMain.o	src/backend/executor	execMain.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execParallel.o	src/backend/executor	execParallel.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execPartition.o	src/backend/executor	execPartition.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execProcnode.o	src/backend/executor	execProcnode.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execReplication.o	src/backend/executor	execReplication.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execSRF.o	src/backend/executor	execSRF.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execScan.o	src/backend/executor	execScan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execTuples.o	src/backend/executor	execTuples.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/execUtils.o	src/backend/executor	execUtils.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/functions.o	src/backend/executor	functions.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/instrument.o	src/backend/executor	instrument.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeAgg.o	src/backend/executor	nodeAgg.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeAppend.o	src/backend/executor	nodeAppend.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeBitmapAnd.o	src/backend/executor	nodeBitmapAnd.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeBitmapHeapscan.o	src/backend/executor	nodeBitmapHeapscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeBitmapIndexscan.o	src/backend/executor	nodeBitmapIndexscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeBitmapOr.o	src/backend/executor	nodeBitmapOr.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeCtescan.o	src/backend/executor	nodeCtescan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeCustom.o	src/backend/executor	nodeCustom.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeForeignscan.o	src/backend/executor	nodeForeignscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeFunctionscan.o	src/backend/executor	nodeFunctionscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeGather.o	src/backend/executor	nodeGather.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeGatherMerge.o	src/backend/executor	nodeGatherMerge.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeGroup.o	src/backend/executor	nodeGroup.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeHash.o	src/backend/executor	nodeHash.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeHashjoin.o	src/backend/executor	nodeHashjoin.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeIncrementalSort.o	src/backend/executor	nodeIncrementalSort.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeIndexonlyscan.o	src/backend/executor	nodeIndexonlyscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeIndexscan.o	src/backend/executor	nodeIndexscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeLimit.o	src/backend/executor	nodeLimit.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeLockRows.o	src/backend/executor	nodeLockRows.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeMaterial.o	src/backend/executor	nodeMaterial.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeMemoize.o	src/backend/executor	nodeMemoize.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeMergeAppend.o	src/backend/executor	nodeMergeAppend.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeMergejoin.o	src/backend/executor	nodeMergejoin.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeModifyTable.o	src/backend/executor	nodeModifyTable.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeNamedtuplestorescan.o	src/backend/executor	nodeNamedtuplestorescan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeNestloop.o	src/backend/executor	nodeNestloop.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeProjectSet.o	src/backend/executor	nodeProjectSet.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeRecursiveunion.o	src/backend/executor	nodeRecursiveunion.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeResult.o	src/backend/executor	nodeResult.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeSamplescan.o	src/backend/executor	nodeSamplescan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeSeqscan.o	src/backend/executor	nodeSeqscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeSetOp.o	src/backend/executor	nodeSetOp.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeSort.o	src/backend/executor	nodeSort.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeSubplan.o	src/backend/executor	nodeSubplan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeSubqueryscan.o	src/backend/executor	nodeSubqueryscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeTableFuncscan.o	src/backend/executor	nodeTableFuncscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeTidrangescan.o	src/backend/executor	nodeTidrangescan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeTidscan.o	src/backend/executor	nodeTidscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeUnique.o	src/backend/executor	nodeUnique.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeValuesscan.o	src/backend/executor	nodeValuesscan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeWindowAgg.o	src/backend/executor	nodeWindowAgg.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/nodeWorktablescan.o	src/backend/executor	nodeWorktablescan.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/spi.o	src/backend/executor	spi.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/tqueue.o	src/backend/executor	tqueue.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/executor/tstoreReceiver.o	src/backend/executor	tstoreReceiver.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/foreign/foreign.o	src/backend/foreign	foreign.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/jit/jit.o	src/backend/jit	jit.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/lib/bipartite_match.o	src/backend/lib	bipartite_match.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/lib/bloomfilter.o	src/backend/lib	bloomfilter.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/lib/dshash.o	src/backend/lib	dshash.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/lib/hyperloglog.o	src/backend/lib	hyperloglog.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/lib/ilist.o	src/backend/lib	ilist.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/lib/integerset.o	src/backend/lib	integerset.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/lib/knapsack.o	src/backend/lib	knapsack.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/lib/pairingheap.o	src/backend/lib	pairingheap.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/lib/rbtree.o	src/backend/lib	rbtree.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/auth-sasl.o	src/backend/libpq	auth-sasl.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/auth-scram.o	src/backend/libpq	auth-scram.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/auth.o	src/backend/libpq	auth.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/be-fe-helpers.o	src/backend/libpq	be-fe-helpers.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/be-fsstubs.o	src/backend/libpq	be-fsstubs.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/be-secure-common.o	src/backend/libpq	be-secure-common.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/be-secure.o	src/backend/libpq	be-secure.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/crypt.o	src/backend/libpq	crypt.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/hba.o	src/backend/libpq	hba.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/ifaddr.o	src/backend/libpq	ifaddr.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/pqcomm.o	src/backend/libpq	pqcomm.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/pqformat.o	src/backend/libpq	pqformat.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/pqmq.o	src/backend/libpq	pqmq.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/libpq/pqsignal.o	src/backend/libpq	pqsignal.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/main/main.o	src/backend/main	main.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/bitmapset.o	src/backend/nodes	bitmapset.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/copyfuncs.o	src/backend/nodes	copyfuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/equalfuncs.o	src/backend/nodes	equalfuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/extensible.o	src/backend/nodes	extensible.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/list.o	src/backend/nodes	list.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/makefuncs.o	src/backend/nodes	makefuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/multibitmapset.o	src/backend/nodes	multibitmapset.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/nodeFuncs.o	src/backend/nodes	nodeFuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/outfuncs.o	src/backend/nodes	outfuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/params.o	src/backend/nodes	params.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/print.o	src/backend/nodes	print.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/queryjumblefuncs.o	src/backend/nodes	queryjumblefuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/read.o	src/backend/nodes	read.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/readfuncs.o	src/backend/nodes	readfuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/tidbitmap.o	src/backend/nodes	tidbitmap.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/nodes/value.o	src/backend/nodes	value.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_copy.o	src/backend/optimizer/geqo	geqo_copy.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_cx.o	src/backend/optimizer/geqo	geqo_cx.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_erx.o	src/backend/optimizer/geqo	geqo_erx.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_eval.o	src/backend/optimizer/geqo	geqo_eval.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_main.o	src/backend/optimizer/geqo	geqo_main.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_misc.o	src/backend/optimizer/geqo	geqo_misc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_mutation.o	src/backend/optimizer/geqo	geqo_mutation.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_ox1.o	src/backend/optimizer/geqo	geqo_ox1.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_ox2.o	src/backend/optimizer/geqo	geqo_ox2.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_pmx.o	src/backend/optimizer/geqo	geqo_pmx.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_pool.o	src/backend/optimizer/geqo	geqo_pool.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_px.o	src/backend/optimizer/geqo	geqo_px.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_random.o	src/backend/optimizer/geqo	geqo_random.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_recombination.o	src/backend/optimizer/geqo	geqo_recombination.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/geqo/geqo_selection.o	src/backend/optimizer/geqo	geqo_selection.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/path/allpaths.o	src/backend/optimizer/path	allpaths.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/path/clausesel.o	src/backend/optimizer/path	clausesel.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/path/costsize.o	src/backend/optimizer/path	costsize.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/path/equivclass.o	src/backend/optimizer/path	equivclass.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/path/indxpath.o	src/backend/optimizer/path	indxpath.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/path/joinpath.o	src/backend/optimizer/path	joinpath.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/path/joinrels.o	src/backend/optimizer/path	joinrels.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/path/pathkeys.o	src/backend/optimizer/path	pathkeys.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/path/tidpath.o	src/backend/optimizer/path	tidpath.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/plan/analyzejoins.o	src/backend/optimizer/plan	analyzejoins.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/plan/createplan.o	src/backend/optimizer/plan	createplan.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/plan/initsplan.o	src/backend/optimizer/plan	initsplan.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/plan/planagg.o	src/backend/optimizer/plan	planagg.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/plan/planmain.o	src/backend/optimizer/plan	planmain.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/plan/planner.o	src/backend/optimizer/plan	planner.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/plan/setrefs.o	src/backend/optimizer/plan	setrefs.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/plan/subselect.o	src/backend/optimizer/plan	subselect.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/prep/prepagg.o	src/backend/optimizer/prep	prepagg.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/prep/prepjointree.o	src/backend/optimizer/prep	prepjointree.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/prep/prepqual.o	src/backend/optimizer/prep	prepqual.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/prep/preptlist.o	src/backend/optimizer/prep	preptlist.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/prep/prepunion.o	src/backend/optimizer/prep	prepunion.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/appendinfo.o	src/backend/optimizer/util	appendinfo.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/clauses.o	src/backend/optimizer/util	clauses.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/inherit.o	src/backend/optimizer/util	inherit.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/joininfo.o	src/backend/optimizer/util	joininfo.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/orclauses.o	src/backend/optimizer/util	orclauses.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/paramassign.o	src/backend/optimizer/util	paramassign.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/pathnode.o	src/backend/optimizer/util	pathnode.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/placeholder.o	src/backend/optimizer/util	placeholder.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/plancat.o	src/backend/optimizer/util	plancat.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/predtest.o	src/backend/optimizer/util	predtest.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/relnode.o	src/backend/optimizer/util	relnode.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/restrictinfo.o	src/backend/optimizer/util	restrictinfo.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/tlist.o	src/backend/optimizer/util	tlist.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/optimizer/util/var.o	src/backend/optimizer/util	var.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/analyze.o	src/backend/parser	analyze.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/gram.o	src/backend/parser	gram.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_agg.o	src/backend/parser	parse_agg.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_clause.o	src/backend/parser	parse_clause.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_coerce.o	src/backend/parser	parse_coerce.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_collate.o	src/backend/parser	parse_collate.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_cte.o	src/backend/parser	parse_cte.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_enr.o	src/backend/parser	parse_enr.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_expr.o	src/backend/parser	parse_expr.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_func.o	src/backend/parser	parse_func.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_jsontable.o	src/backend/parser	parse_jsontable.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_merge.o	src/backend/parser	parse_merge.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_node.o	src/backend/parser	parse_node.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_oper.o	src/backend/parser	parse_oper.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_param.o	src/backend/parser	parse_param.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_relation.o	src/backend/parser	parse_relation.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_target.o	src/backend/parser	parse_target.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_type.o	src/backend/parser	parse_type.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parse_utilcmd.o	src/backend/parser	parse_utilcmd.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/parser.o	src/backend/parser	parser.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/scan.o	src/backend/parser	scan.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/parser/scansup.o	src/backend/parser	scansup.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/partitioning/partbounds.o	src/backend/partitioning	partbounds.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/partitioning/partdesc.o	src/backend/partitioning	partdesc.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/partitioning/partprune.o	src/backend/partitioning	partprune.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/port/atomics.o	src/backend/port	atomics.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/port/pg_sema.o	src/backend/port	pg_sema.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/port/pg_shmem.o	src/backend/port	pg_shmem.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/autovacuum.o	src/backend/postmaster	autovacuum.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/auxprocess.o	src/backend/postmaster	auxprocess.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/bgworker.o	src/backend/postmaster	bgworker.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/bgwriter.o	src/backend/postmaster	bgwriter.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/checkpointer.o	src/backend/postmaster	checkpointer.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/fork_process.o	src/backend/postmaster	fork_process.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/interrupt.o	src/backend/postmaster	interrupt.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/launch_backend.o	src/backend/postmaster	launch_backend.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/pgarch.o	src/backend/postmaster	pgarch.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/postmaster.o	src/backend/postmaster	postmaster.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/startup.o	src/backend/postmaster	startup.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/syslogger.o	src/backend/postmaster	syslogger.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/walsummarizer.o	src/backend/postmaster	walsummarizer.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/postmaster/walwriter.o	src/backend/postmaster	walwriter.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/regex/regcomp.o	src/backend/regex	regcomp.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/regex/regerror.o	src/backend/regex	regerror.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/regex/regexec.o	src/backend/regex	regexec.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/regex/regexport.o	src/backend/regex	regexport.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/regex/regfree.o	src/backend/regex	regfree.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/regex/regprefix.o	src/backend/regex	regprefix.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/applyparallelworker.o	src/backend/replication/logical	applyparallelworker.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/decode.o	src/backend/replication/logical	decode.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/launcher.o	src/backend/replication/logical	launcher.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/logical.o	src/backend/replication/logical	logical.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/logicalfuncs.o	src/backend/replication/logical	logicalfuncs.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/message.o	src/backend/replication/logical	message.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/origin.o	src/backend/replication/logical	origin.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/proto.o	src/backend/replication/logical	proto.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/relation.o	src/backend/replication/logical	relation.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/reorderbuffer.o	src/backend/replication/logical	reorderbuffer.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/slotsync.o	src/backend/replication/logical	slotsync.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/snapbuild.o	src/backend/replication/logical	snapbuild.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/tablesync.o	src/backend/replication/logical	tablesync.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/logical/worker.o	src/backend/replication/logical	worker.c	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/pgoutput/pgoutput.o	src/backend/replication/pgoutput	pgoutput.c	-I	../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_pgoutput	-D	_PG_init=_PG_init_pgoutput
+src/backend/replication/repl_gram.o	src/backend/replication	repl_gram.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/repl_scanner.o	src/backend/replication	repl_scanner.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/slot.o	src/backend/replication	slot.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/slotfuncs.o	src/backend/replication	slotfuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/syncrep.o	src/backend/replication	syncrep.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/syncrep_gram.o	src/backend/replication	syncrep_gram.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/syncrep_scanner.o	src/backend/replication	syncrep_scanner.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/walreceiver.o	src/backend/replication	walreceiver.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/walreceiverfuncs.o	src/backend/replication	walreceiverfuncs.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/replication/walsender.o	src/backend/replication	walsender.c	-I	.	-I	.	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/rewrite/rewriteDefine.o	src/backend/rewrite	rewriteDefine.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/rewrite/rewriteHandler.o	src/backend/rewrite	rewriteHandler.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/rewrite/rewriteManip.o	src/backend/rewrite	rewriteManip.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/rewrite/rewriteRemove.o	src/backend/rewrite	rewriteRemove.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/rewrite/rewriteSearchCycle.o	src/backend/rewrite	rewriteSearchCycle.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/rewrite/rewriteSupport.o	src/backend/rewrite	rewriteSupport.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/rewrite/rowsecurity.o	src/backend/rewrite	rowsecurity.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/snowball/api.o	src/backend/snowball	./libstemmer/api.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/dict_snowball.o	src/backend/snowball	dict_snowball.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_basque.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_basque.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_catalan.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_catalan.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_danish.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_danish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_dutch.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_dutch.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_english.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_english.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_finnish.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_finnish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_french.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_french.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_german.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_german.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_indonesian.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_indonesian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_irish.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_irish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_italian.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_italian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_norwegian.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_norwegian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_porter.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_porter.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_portuguese.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_portuguese.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_spanish.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_spanish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_1_swedish.o	src/backend/snowball	./libstemmer/stem_ISO_8859_1_swedish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_2_hungarian.o	src/backend/snowball	./libstemmer/stem_ISO_8859_2_hungarian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_ISO_8859_2_romanian.o	src/backend/snowball	./libstemmer/stem_ISO_8859_2_romanian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_KOI8_R_russian.o	src/backend/snowball	./libstemmer/stem_KOI8_R_russian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_arabic.o	src/backend/snowball	./libstemmer/stem_UTF_8_arabic.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_armenian.o	src/backend/snowball	./libstemmer/stem_UTF_8_armenian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_basque.o	src/backend/snowball	./libstemmer/stem_UTF_8_basque.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_catalan.o	src/backend/snowball	./libstemmer/stem_UTF_8_catalan.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_danish.o	src/backend/snowball	./libstemmer/stem_UTF_8_danish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_dutch.o	src/backend/snowball	./libstemmer/stem_UTF_8_dutch.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_english.o	src/backend/snowball	./libstemmer/stem_UTF_8_english.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_finnish.o	src/backend/snowball	./libstemmer/stem_UTF_8_finnish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_french.o	src/backend/snowball	./libstemmer/stem_UTF_8_french.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_german.o	src/backend/snowball	./libstemmer/stem_UTF_8_german.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_greek.o	src/backend/snowball	./libstemmer/stem_UTF_8_greek.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_hindi.o	src/backend/snowball	./libstemmer/stem_UTF_8_hindi.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_hungarian.o	src/backend/snowball	./libstemmer/stem_UTF_8_hungarian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_indonesian.o	src/backend/snowball	./libstemmer/stem_UTF_8_indonesian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_irish.o	src/backend/snowball	./libstemmer/stem_UTF_8_irish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_italian.o	src/backend/snowball	./libstemmer/stem_UTF_8_italian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_lithuanian.o	src/backend/snowball	./libstemmer/stem_UTF_8_lithuanian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_nepali.o	src/backend/snowball	./libstemmer/stem_UTF_8_nepali.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_norwegian.o	src/backend/snowball	./libstemmer/stem_UTF_8_norwegian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_porter.o	src/backend/snowball	./libstemmer/stem_UTF_8_porter.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_portuguese.o	src/backend/snowball	./libstemmer/stem_UTF_8_portuguese.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_romanian.o	src/backend/snowball	./libstemmer/stem_UTF_8_romanian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_russian.o	src/backend/snowball	./libstemmer/stem_UTF_8_russian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_serbian.o	src/backend/snowball	./libstemmer/stem_UTF_8_serbian.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_spanish.o	src/backend/snowball	./libstemmer/stem_UTF_8_spanish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_swedish.o	src/backend/snowball	./libstemmer/stem_UTF_8_swedish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_tamil.o	src/backend/snowball	./libstemmer/stem_UTF_8_tamil.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_turkish.o	src/backend/snowball	./libstemmer/stem_UTF_8_turkish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/stem_UTF_8_yiddish.o	src/backend/snowball	./libstemmer/stem_UTF_8_yiddish.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/snowball/utilities.o	src/backend/snowball	./libstemmer/utilities.c	-I	../../../src/include/snowball	-I	../../../src/include/snowball/libstemmer	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_dict_snowball	-D	_PG_init=_PG_init_dict_snowball
+src/backend/statistics/dependencies.o	src/backend/statistics	dependencies.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/statistics/extended_stats.o	src/backend/statistics	extended_stats.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/statistics/mcv.o	src/backend/statistics	mcv.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/statistics/mvdistinct.o	src/backend/statistics	mvdistinct.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/aio/read_stream.o	src/backend/storage/aio	read_stream.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/buffer/buf_init.o	src/backend/storage/buffer	buf_init.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/buffer/buf_table.o	src/backend/storage/buffer	buf_table.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/buffer/bufmgr.o	src/backend/storage/buffer	bufmgr.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/buffer/freelist.o	src/backend/storage/buffer	freelist.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/buffer/localbuf.o	src/backend/storage/buffer	localbuf.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/file/buffile.o	src/backend/storage/file	buffile.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/file/copydir.o	src/backend/storage/file	copydir.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/file/fd.o	src/backend/storage/file	fd.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/file/fileset.o	src/backend/storage/file	fileset.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/file/reinit.o	src/backend/storage/file	reinit.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/file/sharedfileset.o	src/backend/storage/file	sharedfileset.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/freespace/freespace.o	src/backend/storage/freespace	freespace.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/freespace/fsmpage.o	src/backend/storage/freespace	fsmpage.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/freespace/indexfsm.o	src/backend/storage/freespace	indexfsm.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/barrier.o	src/backend/storage/ipc	barrier.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/dsm.o	src/backend/storage/ipc	dsm.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/dsm_impl.o	src/backend/storage/ipc	dsm_impl.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/dsm_registry.o	src/backend/storage/ipc	dsm_registry.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/ipc.o	src/backend/storage/ipc	ipc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/ipci.o	src/backend/storage/ipc	ipci.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/latch.o	src/backend/storage/ipc	latch.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/pmsignal.o	src/backend/storage/ipc	pmsignal.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/procarray.o	src/backend/storage/ipc	procarray.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/procsignal.o	src/backend/storage/ipc	procsignal.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/shm_mq.o	src/backend/storage/ipc	shm_mq.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/shm_toc.o	src/backend/storage/ipc	shm_toc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/shmem.o	src/backend/storage/ipc	shmem.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/signalfuncs.o	src/backend/storage/ipc	signalfuncs.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/sinval.o	src/backend/storage/ipc	sinval.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/sinvaladt.o	src/backend/storage/ipc	sinvaladt.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/ipc/standby.o	src/backend/storage/ipc	standby.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/large_object/inv_api.o	src/backend/storage/large_object	inv_api.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/lmgr/condition_variable.o	src/backend/storage/lmgr	condition_variable.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/lmgr/deadlock.o	src/backend/storage/lmgr	deadlock.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/lmgr/lmgr.o	src/backend/storage/lmgr	lmgr.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/lmgr/lock.o	src/backend/storage/lmgr	lock.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/lmgr/lwlock.o	src/backend/storage/lmgr	lwlock.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/lmgr/predicate.o	src/backend/storage/lmgr	predicate.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/lmgr/proc.o	src/backend/storage/lmgr	proc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/lmgr/s_lock.o	src/backend/storage/lmgr	s_lock.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/lmgr/spin.o	src/backend/storage/lmgr	spin.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/page/bufpage.o	src/backend/storage/page	bufpage.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/page/checksum.o	src/backend/storage/page	checksum.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/page/itemptr.o	src/backend/storage/page	itemptr.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/smgr/bulk_write.o	src/backend/storage/smgr	bulk_write.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/smgr/md.o	src/backend/storage/smgr	md.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/smgr/smgr.o	src/backend/storage/smgr	smgr.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/storage/sync/sync.o	src/backend/storage/sync	sync.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/tcop/backend_startup.o	src/backend/tcop	backend_startup.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tcop/cmdtag.o	src/backend/tcop	cmdtag.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tcop/dest.o	src/backend/tcop	dest.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tcop/fastpath.o	src/backend/tcop	fastpath.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tcop/postgres.o	src/backend/tcop	postgres.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tcop/pquery.o	src/backend/tcop	pquery.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tcop/utility.o	src/backend/tcop	utility.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/dict.o	src/backend/tsearch	dict.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/dict_ispell.o	src/backend/tsearch	dict_ispell.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/dict_simple.o	src/backend/tsearch	dict_simple.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/dict_synonym.o	src/backend/tsearch	dict_synonym.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/dict_thesaurus.o	src/backend/tsearch	dict_thesaurus.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/regis.o	src/backend/tsearch	regis.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/spell.o	src/backend/tsearch	spell.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/to_tsany.o	src/backend/tsearch	to_tsany.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/ts_locale.o	src/backend/tsearch	ts_locale.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/ts_parse.o	src/backend/tsearch	ts_parse.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/ts_selfuncs.o	src/backend/tsearch	ts_selfuncs.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/ts_typanalyze.o	src/backend/tsearch	ts_typanalyze.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/ts_utils.o	src/backend/tsearch	ts_utils.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/wparser.o	src/backend/tsearch	wparser.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/tsearch/wparser_def.o	src/backend/tsearch	wparser_def.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/backend_progress.o	src/backend/utils/activity	backend_progress.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/backend_status.o	src/backend/utils/activity	backend_status.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat.o	src/backend/utils/activity	pgstat.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_archiver.o	src/backend/utils/activity	pgstat_archiver.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_bgwriter.o	src/backend/utils/activity	pgstat_bgwriter.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_checkpointer.o	src/backend/utils/activity	pgstat_checkpointer.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_database.o	src/backend/utils/activity	pgstat_database.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_function.o	src/backend/utils/activity	pgstat_function.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_io.o	src/backend/utils/activity	pgstat_io.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_relation.o	src/backend/utils/activity	pgstat_relation.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_replslot.o	src/backend/utils/activity	pgstat_replslot.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_shmem.o	src/backend/utils/activity	pgstat_shmem.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_slru.o	src/backend/utils/activity	pgstat_slru.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_subscription.o	src/backend/utils/activity	pgstat_subscription.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_wal.o	src/backend/utils/activity	pgstat_wal.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/pgstat_xact.o	src/backend/utils/activity	pgstat_xact.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/wait_event.o	src/backend/utils/activity	wait_event.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/activity/wait_event_funcs.o	src/backend/utils/activity	wait_event_funcs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/acl.o	src/backend/utils/adt	acl.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/amutils.o	src/backend/utils/adt	amutils.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/array_expanded.o	src/backend/utils/adt	array_expanded.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/array_selfuncs.o	src/backend/utils/adt	array_selfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/array_typanalyze.o	src/backend/utils/adt	array_typanalyze.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/array_userfuncs.o	src/backend/utils/adt	array_userfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/arrayfuncs.o	src/backend/utils/adt	arrayfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/arraysubs.o	src/backend/utils/adt	arraysubs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/arrayutils.o	src/backend/utils/adt	arrayutils.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/ascii.o	src/backend/utils/adt	ascii.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/bool.o	src/backend/utils/adt	bool.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/cash.o	src/backend/utils/adt	cash.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/char.o	src/backend/utils/adt	char.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/cryptohashfuncs.o	src/backend/utils/adt	cryptohashfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/date.o	src/backend/utils/adt	date.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/datetime.o	src/backend/utils/adt	datetime.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/datum.o	src/backend/utils/adt	datum.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/dbsize.o	src/backend/utils/adt	dbsize.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/domains.o	src/backend/utils/adt	domains.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/encode.o	src/backend/utils/adt	encode.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/enum.o	src/backend/utils/adt	enum.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/expandeddatum.o	src/backend/utils/adt	expandeddatum.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/expandedrecord.o	src/backend/utils/adt	expandedrecord.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/float.o	src/backend/utils/adt	float.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/format_type.o	src/backend/utils/adt	format_type.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/formatting.o	src/backend/utils/adt	formatting.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/genfile.o	src/backend/utils/adt	genfile.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/geo_ops.o	src/backend/utils/adt	geo_ops.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/geo_selfuncs.o	src/backend/utils/adt	geo_selfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/geo_spgist.o	src/backend/utils/adt	geo_spgist.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/hbafuncs.o	src/backend/utils/adt	hbafuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/inet_cidr_ntop.o	src/backend/utils/adt	inet_cidr_ntop.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/inet_net_pton.o	src/backend/utils/adt	inet_net_pton.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/int.o	src/backend/utils/adt	int.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/int8.o	src/backend/utils/adt	int8.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/json.o	src/backend/utils/adt	json.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonb.o	src/backend/utils/adt	jsonb.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonb_gin.o	src/backend/utils/adt	jsonb_gin.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonb_op.o	src/backend/utils/adt	jsonb_op.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonb_util.o	src/backend/utils/adt	jsonb_util.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonbsubs.o	src/backend/utils/adt	jsonbsubs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonfuncs.o	src/backend/utils/adt	jsonfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonpath.o	src/backend/utils/adt	jsonpath.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonpath_exec.o	src/backend/utils/adt	jsonpath_exec.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonpath_gram.o	src/backend/utils/adt	jsonpath_gram.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/jsonpath_scan.o	src/backend/utils/adt	jsonpath_scan.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/like.o	src/backend/utils/adt	like.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/like_support.o	src/backend/utils/adt	like_support.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/lockfuncs.o	src/backend/utils/adt	lockfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/mac.o	src/backend/utils/adt	mac.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/mac8.o	src/backend/utils/adt	mac8.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/mcxtfuncs.o	src/backend/utils/adt	mcxtfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/misc.o	src/backend/utils/adt	misc.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/multirangetypes.o	src/backend/utils/adt	multirangetypes.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/multirangetypes_selfuncs.o	src/backend/utils/adt	multirangetypes_selfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/name.o	src/backend/utils/adt	name.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/network.o	src/backend/utils/adt	network.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/network_gist.o	src/backend/utils/adt	network_gist.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/network_selfuncs.o	src/backend/utils/adt	network_selfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/network_spgist.o	src/backend/utils/adt	network_spgist.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/numeric.o	src/backend/utils/adt	numeric.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/numutils.o	src/backend/utils/adt	numutils.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/oid.o	src/backend/utils/adt	oid.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/oracle_compat.o	src/backend/utils/adt	oracle_compat.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/orderedsetaggs.o	src/backend/utils/adt	orderedsetaggs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/partitionfuncs.o	src/backend/utils/adt	partitionfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/pg_locale.o	src/backend/utils/adt	pg_locale.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/pg_lsn.o	src/backend/utils/adt	pg_lsn.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/pg_upgrade_support.o	src/backend/utils/adt	pg_upgrade_support.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/pgstatfuncs.o	src/backend/utils/adt	pgstatfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/pseudorandomfuncs.o	src/backend/utils/adt	pseudorandomfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/pseudotypes.o	src/backend/utils/adt	pseudotypes.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/quote.o	src/backend/utils/adt	quote.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/rangetypes.o	src/backend/utils/adt	rangetypes.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/rangetypes_gist.o	src/backend/utils/adt	rangetypes_gist.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/rangetypes_selfuncs.o	src/backend/utils/adt	rangetypes_selfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/rangetypes_spgist.o	src/backend/utils/adt	rangetypes_spgist.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/rangetypes_typanalyze.o	src/backend/utils/adt	rangetypes_typanalyze.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/regexp.o	src/backend/utils/adt	regexp.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/regproc.o	src/backend/utils/adt	regproc.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/ri_triggers.o	src/backend/utils/adt	ri_triggers.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/rowtypes.o	src/backend/utils/adt	rowtypes.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/ruleutils.o	src/backend/utils/adt	ruleutils.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/selfuncs.o	src/backend/utils/adt	selfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tid.o	src/backend/utils/adt	tid.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/timestamp.o	src/backend/utils/adt	timestamp.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/trigfuncs.o	src/backend/utils/adt	trigfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsginidx.o	src/backend/utils/adt	tsginidx.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsgistidx.o	src/backend/utils/adt	tsgistidx.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsquery.o	src/backend/utils/adt	tsquery.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsquery_cleanup.o	src/backend/utils/adt	tsquery_cleanup.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsquery_gist.o	src/backend/utils/adt	tsquery_gist.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsquery_op.o	src/backend/utils/adt	tsquery_op.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsquery_rewrite.o	src/backend/utils/adt	tsquery_rewrite.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsquery_util.o	src/backend/utils/adt	tsquery_util.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsrank.o	src/backend/utils/adt	tsrank.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsvector.o	src/backend/utils/adt	tsvector.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsvector_op.o	src/backend/utils/adt	tsvector_op.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/tsvector_parser.o	src/backend/utils/adt	tsvector_parser.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/uuid.o	src/backend/utils/adt	uuid.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/varbit.o	src/backend/utils/adt	varbit.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/varchar.o	src/backend/utils/adt	varchar.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/varlena.o	src/backend/utils/adt	varlena.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/version.o	src/backend/utils/adt	version.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/waitfuncs.o	src/backend/utils/adt	waitfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/windowfuncs.o	src/backend/utils/adt	windowfuncs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/xid.o	src/backend/utils/adt	xid.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/xid8funcs.o	src/backend/utils/adt	xid8funcs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/adt/xml.o	src/backend/utils/adt	xml.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/attoptcache.o	src/backend/utils/cache	attoptcache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/catcache.o	src/backend/utils/cache	catcache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/evtcache.o	src/backend/utils/cache	evtcache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/inval.o	src/backend/utils/cache	inval.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/lsyscache.o	src/backend/utils/cache	lsyscache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/partcache.o	src/backend/utils/cache	partcache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/plancache.o	src/backend/utils/cache	plancache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/relcache.o	src/backend/utils/cache	relcache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/relfilenumbermap.o	src/backend/utils/cache	relfilenumbermap.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/relmapper.o	src/backend/utils/cache	relmapper.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/spccache.o	src/backend/utils/cache	spccache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/syscache.o	src/backend/utils/cache	syscache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/ts_cache.o	src/backend/utils/cache	ts_cache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/cache/typcache.o	src/backend/utils/cache	typcache.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/error/assert.o	src/backend/utils/error	assert.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/error/csvlog.o	src/backend/utils/error	csvlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/error/elog.o	src/backend/utils/error	elog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/error/jsonlog.o	src/backend/utils/error	jsonlog.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/fmgr/dfmgr.o	src/backend/utils/fmgr	dfmgr.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/fmgr/fmgr.o	src/backend/utils/fmgr	fmgr.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/fmgr/funcapi.o	src/backend/utils/fmgr	funcapi.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/fmgrtab.o	src/backend/utils	fmgrtab.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/hash/dynahash.o	src/backend/utils/hash	dynahash.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/hash/pg_crc.o	src/backend/utils/hash	pg_crc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/init/globals.o	src/backend/utils/init	globals.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/init/miscinit.o	src/backend/utils/init	miscinit.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/init/postinit.o	src/backend/utils/init	postinit.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/init/usercontext.o	src/backend/utils/init	usercontext.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mb/conv.o	src/backend/utils/mb	conv.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mb/conversion_procs/cyrillic_and_mic/cyrillic_and_mic.o	src/backend/utils/mb/conversion_procs/cyrillic_and_mic	cyrillic_and_mic.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_cyrillic_and_mic	-D	_PG_init=_PG_init_cyrillic_and_mic
+src/backend/utils/mb/conversion_procs/euc2004_sjis2004/euc2004_sjis2004.o	src/backend/utils/mb/conversion_procs/euc2004_sjis2004	euc2004_sjis2004.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_euc2004_sjis2004	-D	_PG_init=_PG_init_euc2004_sjis2004
+src/backend/utils/mb/conversion_procs/euc_cn_and_mic/euc_cn_and_mic.o	src/backend/utils/mb/conversion_procs/euc_cn_and_mic	euc_cn_and_mic.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_euc_cn_and_mic	-D	_PG_init=_PG_init_euc_cn_and_mic
+src/backend/utils/mb/conversion_procs/euc_jp_and_sjis/euc_jp_and_sjis.o	src/backend/utils/mb/conversion_procs/euc_jp_and_sjis	euc_jp_and_sjis.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_euc_jp_and_sjis	-D	_PG_init=_PG_init_euc_jp_and_sjis
+src/backend/utils/mb/conversion_procs/euc_kr_and_mic/euc_kr_and_mic.o	src/backend/utils/mb/conversion_procs/euc_kr_and_mic	euc_kr_and_mic.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_euc_kr_and_mic	-D	_PG_init=_PG_init_euc_kr_and_mic
+src/backend/utils/mb/conversion_procs/euc_tw_and_big5/big5.o	src/backend/utils/mb/conversion_procs/euc_tw_and_big5	big5.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_euc_tw_and_big5	-D	_PG_init=_PG_init_euc_tw_and_big5
+src/backend/utils/mb/conversion_procs/euc_tw_and_big5/euc_tw_and_big5.o	src/backend/utils/mb/conversion_procs/euc_tw_and_big5	euc_tw_and_big5.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_euc_tw_and_big5	-D	_PG_init=_PG_init_euc_tw_and_big5
+src/backend/utils/mb/conversion_procs/latin2_and_win1250/latin2_and_win1250.o	src/backend/utils/mb/conversion_procs/latin2_and_win1250	latin2_and_win1250.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_latin2_and_win1250	-D	_PG_init=_PG_init_latin2_and_win1250
+src/backend/utils/mb/conversion_procs/latin_and_mic/latin_and_mic.o	src/backend/utils/mb/conversion_procs/latin_and_mic	latin_and_mic.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_latin_and_mic	-D	_PG_init=_PG_init_latin_and_mic
+src/backend/utils/mb/conversion_procs/utf8_and_big5/utf8_and_big5.o	src/backend/utils/mb/conversion_procs/utf8_and_big5	utf8_and_big5.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_big5	-D	_PG_init=_PG_init_utf8_and_big5
+src/backend/utils/mb/conversion_procs/utf8_and_cyrillic/utf8_and_cyrillic.o	src/backend/utils/mb/conversion_procs/utf8_and_cyrillic	utf8_and_cyrillic.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_cyrillic	-D	_PG_init=_PG_init_utf8_and_cyrillic
+src/backend/utils/mb/conversion_procs/utf8_and_euc2004/utf8_and_euc2004.o	src/backend/utils/mb/conversion_procs/utf8_and_euc2004	utf8_and_euc2004.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_euc2004	-D	_PG_init=_PG_init_utf8_and_euc2004
+src/backend/utils/mb/conversion_procs/utf8_and_euc_cn/utf8_and_euc_cn.o	src/backend/utils/mb/conversion_procs/utf8_and_euc_cn	utf8_and_euc_cn.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_euc_cn	-D	_PG_init=_PG_init_utf8_and_euc_cn
+src/backend/utils/mb/conversion_procs/utf8_and_euc_jp/utf8_and_euc_jp.o	src/backend/utils/mb/conversion_procs/utf8_and_euc_jp	utf8_and_euc_jp.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_euc_jp	-D	_PG_init=_PG_init_utf8_and_euc_jp
+src/backend/utils/mb/conversion_procs/utf8_and_euc_kr/utf8_and_euc_kr.o	src/backend/utils/mb/conversion_procs/utf8_and_euc_kr	utf8_and_euc_kr.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_euc_kr	-D	_PG_init=_PG_init_utf8_and_euc_kr
+src/backend/utils/mb/conversion_procs/utf8_and_euc_tw/utf8_and_euc_tw.o	src/backend/utils/mb/conversion_procs/utf8_and_euc_tw	utf8_and_euc_tw.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_euc_tw	-D	_PG_init=_PG_init_utf8_and_euc_tw
+src/backend/utils/mb/conversion_procs/utf8_and_gb18030/utf8_and_gb18030.o	src/backend/utils/mb/conversion_procs/utf8_and_gb18030	utf8_and_gb18030.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_gb18030	-D	_PG_init=_PG_init_utf8_and_gb18030
+src/backend/utils/mb/conversion_procs/utf8_and_gbk/utf8_and_gbk.o	src/backend/utils/mb/conversion_procs/utf8_and_gbk	utf8_and_gbk.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_gbk	-D	_PG_init=_PG_init_utf8_and_gbk
+src/backend/utils/mb/conversion_procs/utf8_and_iso8859/utf8_and_iso8859.o	src/backend/utils/mb/conversion_procs/utf8_and_iso8859	utf8_and_iso8859.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_iso8859	-D	_PG_init=_PG_init_utf8_and_iso8859
+src/backend/utils/mb/conversion_procs/utf8_and_iso8859_1/utf8_and_iso8859_1.o	src/backend/utils/mb/conversion_procs/utf8_and_iso8859_1	utf8_and_iso8859_1.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_iso8859_1	-D	_PG_init=_PG_init_utf8_and_iso8859_1
+src/backend/utils/mb/conversion_procs/utf8_and_johab/utf8_and_johab.o	src/backend/utils/mb/conversion_procs/utf8_and_johab	utf8_and_johab.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_johab	-D	_PG_init=_PG_init_utf8_and_johab
+src/backend/utils/mb/conversion_procs/utf8_and_sjis/utf8_and_sjis.o	src/backend/utils/mb/conversion_procs/utf8_and_sjis	utf8_and_sjis.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_sjis	-D	_PG_init=_PG_init_utf8_and_sjis
+src/backend/utils/mb/conversion_procs/utf8_and_sjis2004/utf8_and_sjis2004.o	src/backend/utils/mb/conversion_procs/utf8_and_sjis2004	utf8_and_sjis2004.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_sjis2004	-D	_PG_init=_PG_init_utf8_and_sjis2004
+src/backend/utils/mb/conversion_procs/utf8_and_uhc/utf8_and_uhc.o	src/backend/utils/mb/conversion_procs/utf8_and_uhc	utf8_and_uhc.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_uhc	-D	_PG_init=_PG_init_utf8_and_uhc
+src/backend/utils/mb/conversion_procs/utf8_and_win/utf8_and_win.o	src/backend/utils/mb/conversion_procs/utf8_and_win	utf8_and_win.c	-I	../../../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_utf8_and_win	-D	_PG_init=_PG_init_utf8_and_win
+src/backend/utils/mb/mbutils.o	src/backend/utils/mb	mbutils.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mb/stringinfo_mb.o	src/backend/utils/mb	stringinfo_mb.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mb/wstrcmp.o	src/backend/utils/mb	wstrcmp.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mb/wstrncmp.o	src/backend/utils/mb	wstrncmp.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/conffiles.o	src/backend/utils/misc	conffiles.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/guc-file.o	src/backend/utils/misc	guc-file.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/guc.o	src/backend/utils/misc	guc.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/guc_funcs.o	src/backend/utils/misc	guc_funcs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/guc_tables.o	src/backend/utils/misc	guc_tables.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/help_config.o	src/backend/utils/misc	help_config.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/injection_point.o	src/backend/utils/misc	injection_point.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/pg_config.o	src/backend/utils/misc	pg_config.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/pg_controldata.o	src/backend/utils/misc	pg_controldata.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/pg_rusage.o	src/backend/utils/misc	pg_rusage.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/ps_status.o	src/backend/utils/misc	ps_status.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/queryenvironment.o	src/backend/utils/misc	queryenvironment.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/rls.o	src/backend/utils/misc	rls.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/sampling.o	src/backend/utils/misc	sampling.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/superuser.o	src/backend/utils/misc	superuser.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/timeout.o	src/backend/utils/misc	timeout.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/misc/tzparser.o	src/backend/utils/misc	tzparser.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/alignedalloc.o	src/backend/utils/mmgr	alignedalloc.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/aset.o	src/backend/utils/mmgr	aset.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/bump.o	src/backend/utils/mmgr	bump.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/dsa.o	src/backend/utils/mmgr	dsa.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/freepage.o	src/backend/utils/mmgr	freepage.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/generation.o	src/backend/utils/mmgr	generation.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/mcxt.o	src/backend/utils/mmgr	mcxt.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/memdebug.o	src/backend/utils/mmgr	memdebug.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/portalmem.o	src/backend/utils/mmgr	portalmem.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/mmgr/slab.o	src/backend/utils/mmgr	slab.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/resowner/resowner.o	src/backend/utils/resowner	resowner.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/sort/logtape.o	src/backend/utils/sort	logtape.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/sort/qsort_interruptible.o	src/backend/utils/sort	qsort_interruptible.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/sort/sharedtuplestore.o	src/backend/utils/sort	sharedtuplestore.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/sort/sortsupport.o	src/backend/utils/sort	sortsupport.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/sort/tuplesort.o	src/backend/utils/sort	tuplesort.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/sort/tuplesortvariants.o	src/backend/utils/sort	tuplesortvariants.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/sort/tuplestore.o	src/backend/utils/sort	tuplestore.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/time/combocid.o	src/backend/utils/time	combocid.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/backend/utils/time/snapmgr.o	src/backend/utils/time	snapmgr.c	-I	../../../../src/include	-D	_GNU_SOURCE
+src/bin/initdb/findtimezone.o	src/bin/initdb	findtimezone.c	-D	USE_PRIVATE_ENCODING_FUNCS	-I	../../../src/interfaces/libpq	-I	../../../src/timezone	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/initdb/initdb.o	src/bin/initdb	initdb.c	-D	USE_PRIVATE_ENCODING_FUNCS	-I	../../../src/interfaces/libpq	-I	../../../src/timezone	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/initdb/localtime.o	src/bin/initdb	localtime.c	-D	USE_PRIVATE_ENCODING_FUNCS	-I	../../../src/interfaces/libpq	-I	../../../src/timezone	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/bbstreamer_file.o	src/bin/pg_basebackup	bbstreamer_file.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/bbstreamer_gzip.o	src/bin/pg_basebackup	bbstreamer_gzip.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/bbstreamer_inject.o	src/bin/pg_basebackup	bbstreamer_inject.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/bbstreamer_lz4.o	src/bin/pg_basebackup	bbstreamer_lz4.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/bbstreamer_tar.o	src/bin/pg_basebackup	bbstreamer_tar.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/bbstreamer_zstd.o	src/bin/pg_basebackup	bbstreamer_zstd.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/pg_basebackup.o	src/bin/pg_basebackup	pg_basebackup.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/receivelog.o	src/bin/pg_basebackup	receivelog.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/streamutil.o	src/bin/pg_basebackup	streamutil.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_basebackup/walmethods.o	src/bin/pg_basebackup	walmethods.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pg_ctl/pg_ctl.o	src/bin/pg_ctl	pg_ctl.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pgbench/exprparse.o	src/bin/pgbench	exprparse.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pgbench/exprscan.o	src/bin/pgbench	exprscan.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/pgbench/pgbench.o	src/bin/pgbench	pgbench.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/command.o	src/bin/psql	command.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/common.o	src/bin/psql	common.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/copy.o	src/bin/psql	copy.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/crosstabview.o	src/bin/psql	crosstabview.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/describe.o	src/bin/psql	describe.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/help.o	src/bin/psql	help.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/input.o	src/bin/psql	input.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/large_obj.o	src/bin/psql	large_obj.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/mainloop.o	src/bin/psql	mainloop.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/prompt.o	src/bin/psql	prompt.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/psqlscanslash.o	src/bin/psql	psqlscanslash.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/sql_help.o	src/bin/psql	sql_help.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/startup.o	src/bin/psql	startup.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/stringutils.o	src/bin/psql	stringutils.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/tab-complete.o	src/bin/psql	tab-complete.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/psql/variables.o	src/bin/psql	variables.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/scripts/common.o	src/bin/scripts	common.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/scripts/createdb.o	src/bin/scripts	createdb.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/scripts/pg_isready.o	src/bin/scripts	pg_isready.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/common/archive.o	src/common	archive.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/archive_srv.o	src/common	archive.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/base64.o	src/common	base64.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/base64_srv.o	src/common	base64.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/binaryheap.o	src/common	binaryheap.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/binaryheap_srv.o	src/common	binaryheap.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/blkreftable.o	src/common	blkreftable.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/blkreftable_srv.o	src/common	blkreftable.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/checksum_helper.o	src/common	checksum_helper.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/checksum_helper_srv.o	src/common	checksum_helper.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/compression.o	src/common	compression.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/compression_srv.o	src/common	compression.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/config_info.o	src/common	config_info.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/config_info_srv.o	src/common	config_info.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/controldata_utils.o	src/common	controldata_utils.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/controldata_utils_srv.o	src/common	controldata_utils.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/cryptohash.o	src/common	cryptohash.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/cryptohash_srv.o	src/common	cryptohash.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/d2s.o	src/common	d2s.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/d2s_srv.o	src/common	d2s.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/encnames.o	src/common	encnames.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/encnames_srv.o	src/common	encnames.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/exec.o	src/common	exec.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/exec_srv.o	src/common	exec.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/f2s.o	src/common	f2s.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/f2s_srv.o	src/common	f2s.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/fe_memutils.o	src/common	fe_memutils.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/file_perm.o	src/common	file_perm.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/file_perm_srv.o	src/common	file_perm.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/file_utils.o	src/common	file_utils.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/file_utils_srv.o	src/common	file_utils.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/hashfn.o	src/common	hashfn.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/hashfn_srv.o	src/common	hashfn.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/hmac.o	src/common	hmac.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/hmac_srv.o	src/common	hmac.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/ip.o	src/common	ip.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/ip_srv.o	src/common	ip.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/jsonapi.o	src/common	jsonapi.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/jsonapi_srv.o	src/common	jsonapi.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/keywords.o	src/common	keywords.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/keywords_srv.o	src/common	keywords.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/kwlookup.o	src/common	kwlookup.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/kwlookup_srv.o	src/common	kwlookup.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/link-canary.o	src/common	link-canary.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/link-canary_srv.o	src/common	link-canary.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/logging.o	src/common	logging.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/md5.o	src/common	md5.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/md5_common.o	src/common	md5_common.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/md5_common_srv.o	src/common	md5_common.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/md5_srv.o	src/common	md5.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/parse_manifest.o	src/common	parse_manifest.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/parse_manifest_srv.o	src/common	parse_manifest.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/percentrepl.o	src/common	percentrepl.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/percentrepl_srv.o	src/common	percentrepl.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/pg_get_line.o	src/common	pg_get_line.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/pg_get_line_srv.o	src/common	pg_get_line.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/pg_lzcompress.o	src/common	pg_lzcompress.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/pg_lzcompress_srv.o	src/common	pg_lzcompress.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/pg_prng.o	src/common	pg_prng.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/pg_prng_srv.o	src/common	pg_prng.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/pgfnames.o	src/common	pgfnames.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/pgfnames_srv.o	src/common	pgfnames.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/psprintf.o	src/common	psprintf.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/psprintf_srv.o	src/common	psprintf.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/relpath.o	src/common	relpath.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/relpath_srv.o	src/common	relpath.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/restricted_token.o	src/common	restricted_token.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/rmtree.o	src/common	rmtree.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/rmtree_srv.o	src/common	rmtree.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/saslprep.o	src/common	saslprep.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/saslprep_srv.o	src/common	saslprep.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/scram-common.o	src/common	scram-common.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/scram-common_srv.o	src/common	scram-common.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/sha1.o	src/common	sha1.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/sha1_srv.o	src/common	sha1.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/sha2.o	src/common	sha2.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/sha2_srv.o	src/common	sha2.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/sprompt.o	src/common	sprompt.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/string.o	src/common	string.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/string_srv.o	src/common	string.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/stringinfo.o	src/common	stringinfo.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/stringinfo_srv.o	src/common	stringinfo.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/unicode_case.o	src/common	unicode_case.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/unicode_case_srv.o	src/common	unicode_case.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/unicode_category.o	src/common	unicode_category.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/unicode_category_srv.o	src/common	unicode_category.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/unicode_norm.o	src/common	unicode_norm.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/unicode_norm_srv.o	src/common	unicode_norm.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/username.o	src/common	username.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/username_srv.o	src/common	username.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/wait_error.o	src/common	wait_error.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/wait_error_srv.o	src/common	wait_error.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/common/wchar.o	src/common	wchar.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
+src/common/wchar_srv.o	src/common	wchar.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
+src/fe_utils/archive.o	src/fe_utils	archive.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/cancel.o	src/fe_utils	cancel.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/conditional.o	src/fe_utils	conditional.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/connect_utils.o	src/fe_utils	connect_utils.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/mbprint.o	src/fe_utils	mbprint.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/option_utils.o	src/fe_utils	option_utils.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/parallel_slot.o	src/fe_utils	parallel_slot.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/print.o	src/fe_utils	print.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/psqlscan.o	src/fe_utils	psqlscan.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/query_utils.o	src/fe_utils	query_utils.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/recovery_gen.o	src/fe_utils	recovery_gen.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/simple_list.o	src/fe_utils	simple_list.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/fe_utils/string_utils.o	src/fe_utils	string_utils.c	-D	FRONTEND	-I	../../src/interfaces/libpq	-I	../../src/include	-D	_GNU_SOURCE
+src/interfaces/libpq/fe-auth-scram.o	src/interfaces/libpq	fe-auth-scram.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-auth.o	src/interfaces/libpq	fe-auth.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-cancel.o	src/interfaces/libpq	fe-cancel.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-connect.o	src/interfaces/libpq	fe-connect.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-exec.o	src/interfaces/libpq	fe-exec.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-lobj.o	src/interfaces/libpq	fe-lobj.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-misc.o	src/interfaces/libpq	fe-misc.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-print.o	src/interfaces/libpq	fe-print.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-protocol3.o	src/interfaces/libpq	fe-protocol3.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-secure.o	src/interfaces/libpq	fe-secure.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/fe-trace.o	src/interfaces/libpq	fe-trace.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/legacy-pqsignal.o	src/interfaces/libpq	legacy-pqsignal.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/libpq-events.o	src/interfaces/libpq	libpq-events.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/interfaces/libpq/pqexpbuffer.o	src/interfaces/libpq	pqexpbuffer.c	-D	_REENTRANT	-D	_THREAD_SAFE	-I	.	-I	../../../src/port	-I	../../../src/port	-I	../../../src/include	-D	_GNU_SOURCE	-D	SO_MAJOR_VERSION=5
+src/pl/plpgsql/src/pl_comp.o	src/pl/plpgsql/src	pl_comp.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_plpgsql	-D	_PG_init=_PG_init_plpgsql
+src/pl/plpgsql/src/pl_exec.o	src/pl/plpgsql/src	pl_exec.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_plpgsql	-D	_PG_init=_PG_init_plpgsql
+src/pl/plpgsql/src/pl_funcs.o	src/pl/plpgsql/src	pl_funcs.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_plpgsql	-D	_PG_init=_PG_init_plpgsql
+src/pl/plpgsql/src/pl_gram.o	src/pl/plpgsql/src	pl_gram.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_plpgsql	-D	_PG_init=_PG_init_plpgsql
+src/pl/plpgsql/src/pl_handler.o	src/pl/plpgsql/src	pl_handler.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_plpgsql	-D	_PG_init=_PG_init_plpgsql
+src/pl/plpgsql/src/pl_scanner.o	src/pl/plpgsql/src	pl_scanner.c	-I	.	-I	.	-I	../../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_plpgsql	-D	_PG_init=_PG_init_plpgsql
+src/port/bsearch_arg.o	src/port	bsearch_arg.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/bsearch_arg_srv.o	src/port	bsearch_arg.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/chklocale.o	src/port	chklocale.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/chklocale_srv.o	src/port	chklocale.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/getpeereid.o	src/port	getpeereid.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/getpeereid_srv.o	src/port	getpeereid.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/inet_net_ntop.o	src/port	inet_net_ntop.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/inet_net_ntop_srv.o	src/port	inet_net_ntop.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/noblock.o	src/port	noblock.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/noblock_srv.o	src/port	noblock.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/path.o	src/port	path.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/path_srv.o	src/port	path.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pg_bitutils.o	src/port	pg_bitutils.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pg_bitutils_srv.o	src/port	pg_bitutils.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pg_crc32c_sb8.o	src/port	pg_crc32c_sb8.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pg_crc32c_sb8_srv.o	src/port	pg_crc32c_sb8.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pg_strong_random.o	src/port	pg_strong_random.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pg_strong_random_srv.o	src/port	pg_strong_random.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgcheckdir.o	src/port	pgcheckdir.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgcheckdir_srv.o	src/port	pgcheckdir.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgmkdirp.o	src/port	pgmkdirp.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgmkdirp_srv.o	src/port	pgmkdirp.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgsleep.o	src/port	pgsleep.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgsleep_srv.o	src/port	pgsleep.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgstrcasecmp.o	src/port	pgstrcasecmp.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgstrcasecmp_srv.o	src/port	pgstrcasecmp.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgstrsignal.o	src/port	pgstrsignal.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pgstrsignal_srv.o	src/port	pgstrsignal.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pqsignal.o	src/port	pqsignal.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pqsignal_srv.o	src/port	pqsignal.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/qsort.o	src/port	qsort.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/qsort_arg.o	src/port	qsort_arg.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/qsort_arg_srv.o	src/port	qsort_arg.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/qsort_srv.o	src/port	qsort.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/quotes.o	src/port	quotes.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/quotes_srv.o	src/port	quotes.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/snprintf.o	src/port	snprintf.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/snprintf_srv.o	src/port	snprintf.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/strerror.o	src/port	strerror.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/strerror_srv.o	src/port	strerror.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/tar.o	src/port	tar.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/tar_srv.o	src/port	tar.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/timingsafe_bcmp.o	src/port	timingsafe_bcmp.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/timingsafe_bcmp_srv.o	src/port	timingsafe_bcmp.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/user.o	src/port	user.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/user_srv.o	src/port	user.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/test/regress/pg_regress.o	src/test/regress	pg_regress.c	-I	../../../src/port	-I	../../../src/interfaces/libpq	-D	HOST_TUPLE="x86_64-pc-linux-gnu"	-D	SHELLPROG="/bin/sh"	-I	../../../src/include	-D	_GNU_SOURCE
+src/test/regress/pg_regress_main.o	src/test/regress	pg_regress_main.c	-I	../../../src/include	-D	_GNU_SOURCE
+src/test/regress/regress.o	src/test/regress	regress.c	-I	../../../src/include	-D	_GNU_SOURCE	-D	Pg_magic_func=Pg_magic_func_regress	-D	_PG_init=_PG_init_regress
+src/timezone/localtime.o	src/timezone	localtime.c	-I	../../src/include	-D	_GNU_SOURCE
+src/timezone/pgtz.o	src/timezone	pgtz.c	-I	../../src/include	-D	_GNU_SOURCE
+src/timezone/strftime.o	src/timezone	strftime.c	-I	../../src/include	-D	_GNU_SOURCE
+src/port/explicit_bzero.o	src/port	explicit_bzero.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pthread_barrier_wait.o	src/port	pthread_barrier_wait.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/strlcat.o	src/port	strlcat.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/strlcpy.o	src/port	strlcpy.c	-I	../../src/port	-D	FRONTEND	-I	../../src/include	-D	_GNU_SOURCE
+src/port/explicit_bzero_srv.o	src/port	explicit_bzero.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/pthread_barrier_wait_srv.o	src/port	pthread_barrier_wait.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/strlcat_srv.o	src/port	strlcat.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE
+src/port/strlcpy_srv.o	src/port	strlcpy.c	-I	../../src/port	-I	../../src/include	-D	_GNU_SOURCE

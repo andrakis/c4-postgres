@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+# build.py -- PostgreSQL for 32-bit C4IX (c4's plan-gccpkg, section 8): the units, archives and
+# programs of PostgreSQL's own build (c4/plan: units.tsv, links.json, a replay of a host build
+# with the switches C4IX's configure chose), compiled by gcc's C4 target or by c4lc and linked
+# by c4rlink32 against C4IX's shared libc. Run from c4's root by ports/postgres/c4.mk:
+#
+#   python3 -I ports/postgres/c4/build.py --src ports/postgres --work .postgres/gcc \
+#       --compiler gcc --cc "c4-elf-gcc -Os ..." --rlink ./c4rlink32 --libc LIBC.c4s \
+#       [--libgcc DIR] [--jobs N]
+#
+# The tree it compiles is WORK/src: PostgreSQL's sources as links, with C4IX's configure
+# headers (c4/config), the files a build generates with perl, bison and flex (c4/gen, the
+# host build's; they do not depend on the word size) and configure's links put in as copies.
+# Objects go to WORK/obj, programs to WORK/bin (NAME.c4r). Prints one line a failure and a
+# summary; exits non-zero if a unit or a link fails.
+import argparse, concurrent.futures, json, os, shlex, shutil, subprocess, sys
+
+ap = argparse.ArgumentParser()
+ap.add_argument('--src', required=True)
+ap.add_argument('--work', required=True)
+ap.add_argument('--compiler', choices=('gcc', 'c4lc'), required=True)
+ap.add_argument('--cc', required=True)
+ap.add_argument('--rlink', required=True)
+ap.add_argument('--libc', required=True)
+ap.add_argument('--libgcc', default='')
+ap.add_argument('--jobs', type=int, default=os.cpu_count() or 2)
+a = ap.parse_args()
+
+SRC = os.path.abspath(a.src)
+W = os.path.abspath(a.work)
+C4 = os.path.join(SRC, 'c4')
+T = os.path.join(W, 'src')
+O = os.path.join(W, 'obj')
+B = os.path.join(W, 'bin')
+CC = shlex.split(a.cc)
+
+# ---- the tree --------------------------------------------------------------------------
+# configure's links (C4IX's config.status: CONFIG_LINKS), and the links PostgreSQL's make
+# puts in the tree (c4/plan/srclinks.txt: initdb's localtime.c, the backend's generated
+# headers in src/include, ...), as copies
+LINKS = {'src/include/pg_config_os.h': 'src/include/port/linux.h',
+         'src/backend/port/pg_sema.c': 'src/backend/port/posix_sema.c',
+         'src/backend/port/pg_shmem.c': 'src/backend/port/sysv_shmem.c'}
+for line in open(os.path.join(C4, 'plan', 'srclinks.txt')):
+    if line.strip():
+        dst, frm = line.rstrip('\n').split('\t')
+        LINKS[dst] = frm
+
+def put(rel, frm):
+    dst = os.path.join(T, rel)
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    if os.path.lexists(dst):
+        os.remove(dst)
+    shutil.copyfile(frm, dst)
+
+shutil.rmtree(T, ignore_errors=True)
+for root, dirs, files in os.walk(SRC):
+    rel = os.path.relpath(root, SRC)
+    if rel == '.':
+        dirs[:] = [d for d in dirs if d not in ('.git', 'c4')]
+    os.makedirs(os.path.join(T, rel), exist_ok=True)
+    for f in files:
+        if rel == '.' and f in ('c4.mk', 'c4-images.sh', 'c4ix.vfs.txt'):
+            continue
+        os.symlink(os.path.join(root, f), os.path.join(T, rel, f))
+for top in ('gen', 'config'):
+    base = os.path.join(C4, top)
+    for root, _, files in os.walk(base):
+        for f in files:
+            put(os.path.relpath(os.path.join(root, f), base), os.path.join(root, f))
+for dst, frm in LINKS.items():
+    put(dst, os.path.join(T, frm))
+# version()'s "compiled by": C4IX's configure ran with CC=c99; this build's compiler
+pc = os.path.join(T, 'src/include/pg_config.h')
+s = open(pc).read().replace('compiled by c99,', 'compiled by %s,' % {'gcc': 'gcc (c4-elf)', 'c4lc': 'c4lc'}[a.compiler])
+open(pc, 'w').write(s)
+
+# ---- the units ---------------------------------------------------------------------------
+# pg_config's report of the build (src/common/config_info.c's VAL_*): this one's
+VALS = {'@VAL_CC@': {'gcc': 'c4-elf-gcc', 'c4lc': 'c4lc'}[a.compiler],
+        '@VAL_CFLAGS@': ' '.join(CC[1:]),
+        '@VAL_LDFLAGS@': ''}
+
+def obj(o):
+    return os.path.join(O, o[:-2] + '.c4o')
+
+def compile_one(row):
+    out, d, s, flags = row[0], row[1], row[2], row[3:]
+    flags = [f.replace('@VAL_CC@', VALS['@VAL_CC@']).replace('@VAL_CFLAGS@', VALS['@VAL_CFLAGS@'])
+             .replace('@VAL_LDFLAGS@', VALS['@VAL_LDFLAGS@']) for f in flags]
+    o = obj(out)
+    os.makedirs(os.path.dirname(o), exist_ok=True)
+    if a.compiler == 'gcc':
+        cmd = CC + flags + ['-c', s, '-o', o]
+    else:
+        cmd = CC + flags + [s, o]
+    r = subprocess.run(cmd, cwd=os.path.join(T, d), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    if r.returncode != 0 or not os.path.exists(o):
+        first = next((l for l in r.stdout.splitlines() if 'error' in l or 'rror:' in l), r.stdout.strip()[-200:])
+        return out, first
+    return out, None
+
+rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(C4, 'plan', 'units.tsv')) if l.strip()]
+# libpq's three exported encoding names, and the modules folded into postgres
+extra = [['c4/pqexp.o', '.', os.path.join(C4, 'pqexp.c'), '-I', 'src/include']]
+subprocess.run([sys.executable, '-I', os.path.join(C4, 'mkdltab.py'), T, os.path.join(C4, 'plan'),
+                os.path.join(T, 'c4dltab.c')], check=True, stdout=subprocess.DEVNULL)
+extra.append(['c4/dltab.o', '.', 'c4dltab.c', '-I', 'src/include'])
+shutil.rmtree(O, ignore_errors=True)
+bad = []
+with concurrent.futures.ThreadPoolExecutor(max_workers=a.jobs) as ex:
+    for out, err in ex.map(compile_one, rows + extra):
+        if err:
+            bad.append(out)
+            print('FAIL %s :: %s' % (out, err))
+print('postgres: %d units, %d failed (%s)' % (len(rows) + len(extra), len(bad), a.compiler))
+
+# ---- the programs ----------------------------------------------------------------------------
+J = json.load(open(os.path.join(C4, 'plan', 'links.json')))
+lg = sorted(os.path.join(a.libgcc, f) for f in os.listdir(a.libgcc) if f.endswith('.o')) if a.libgcc else []
+os.makedirs(B, exist_ok=True)
+lbad = []
+for prog, v in sorted(J['plan'].items()):
+    objs = [obj(o) for o in v['objs']]
+    if prog == 'src/backend/postgres':
+        for m in sorted(v.get('modules', {})):
+            objs += [obj(o) for o in v['modules'][m]['objs']]
+        objs.append(obj('c4/dltab.o'))
+    elif 'src/interfaces/libpq/libpq.a' in v['archives']:
+        objs.append(obj('c4/pqexp.o'))
+    mem = []
+    for ar in v['archives']:
+        mem += [obj(o) for o in J['archives'][ar]]
+    name = os.path.basename(prog)
+    out = os.path.join(B, name + '.c4r')
+    cmd = [a.rlink] + objs + ['-l', a.libc, '--start-lib'] + mem + lg + ['-o', out]
+    r = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    if r.returncode != 0:
+        lbad.append(name)
+        print('LINK FAIL %s :: %s' % (name, ' | '.join(r.stdout.splitlines()[:4])))
+print('postgres: %d programs, %d failed' % (len(J['plan']), len(lbad)))
+sys.exit(1 if bad or lbad else 0)
