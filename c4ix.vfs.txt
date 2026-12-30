@@ -1,8 +1,8 @@
+#@in /usr
 # PostgreSQL (ports/postgres): /usr/pgsql, the server and its tools in bin
 # (initdb, pg_ctl, psql, pgbench ...), its catalog, time zones and samples
 # in share, and in lib the names of the modules the server has in itself;
 # each read when first used. Built by gcc's C4 target (c4.mk). 32-bit only
-#@in /usr
 pgsql/:
 	bin/:
 		postgres: c4ix-postgres.c4r

@@ -1,0 +1,6 @@
+# What of this repository goes on C4IX's disk, at /usr/ports/postgres (c4's
+# build-images.sh): its licence and this port's README, not the release's
+# 200 MB tree. c4pc loads the whole disk into the PC's memory, and gcc's
+# programs have no source maps for the IDE's Code tab to follow yet
+COPYRIGHT
+c4/README.md
