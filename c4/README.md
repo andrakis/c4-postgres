@@ -18,13 +18,14 @@ target (C4's plan-gccpkg: the default), or with C4's own compiler c4lc.
 | `c4/share` | What that build installs in `share`: the catalog (`postgres.bki`), the time zones `zic` compiled, the SQL scripts and the samples. |
 | `c4/plan` | PostgreSQL's own build, replayed: `units.tsv` has each unit's directory, source and flags, and `links.json` the programs, archives and modules. `srclinks.txt` lists the links its `make` puts in the tree. In `units.tsv`, `VAL_CC`, `VAL_CFLAGS` and `VAL_LDFLAGS`, which `pg_config` reports, are filled in by the build. |
 | `c4/build.py` | The build: the tree (the sources as links, with the above as copies), the units, and the programs, linked by C4's `c4rlink32` against C4IX's shared libc; `--stage DIR` lays out the install (`bin`, `share`, and in `lib` a file for each module folded into `postgres`); `--steps compile` or `link` does half. |
-| `c4.mk`, `c4-images.sh`, `c4ix.vfs.txt` | This port's part of C4's build: the units compiled as the images' port objects, the programs linked against the images' libc and put on C4IX's 32-bit disk as `/usr/pgsql`. `make test-postgres` tests the disk's, `make test-postgres-c4lc` the same built by c4lc (`PG_COMPILER=c4lc` puts that one on the disk). |
+| `c4.mk` | This port's part of C4's Makefile: `make postgres-built` builds it against the images' libc and stages the package's `/usr/pgsql`, `make test-postgres` tests that, `make test-postgres-c4lc` the same built by c4lc (`PG_COMPILER=c4lc` packages that one). |
+| `c4/disk-sources.txt` | What of this repository would go on C4IX's disk, should the port be put there: its licence and README, not the release's tree. |
 | `c4/mkdltab.py` | The modules PostgreSQL loads with `dlopen` (plpgsql, the snowball dictionaries, the encoding conversions, ...) are linked into `postgres` itself. This writes their table for C4IX's libc (`__c4ix_dlregister`). |
 | `c4/pqexp.c` | libpq's three exported encoding names: C4's programs link libpq and libpgcommon statically, where both copies would clash. |
 | `c4/tests` | `test-postgres.sh`: an install's initdb, a server, `psql`, regression batch A (21 tests, from `src/test/regress`) and a short `pgbench` in 32-bit C4IX on C4's `c4pc-host`, and `pg-run.sh`, what C4IX runs. |
 
-In C4IX it is on the 32-bit disk, and a package (`postgres`) too: the server and its tools in
-`/usr/pgsql/bin`.
+In C4IX it is a package, installed when asked for (`pkg install postgres`), and no part of the
+disk or the CD: the server and its tools in `/usr/pgsql/bin`, its licence in `/usr/pgsql/COPYRIGHT`.
 
 ## Results (2026-12-30, gcc -Os)
 
