@@ -1,9 +1,9 @@
 #!/bin/bash
 # test-postgres.sh PGSQL WORK -- PostgreSQL in 32-bit C4IX (c4pc-host --mmu, this tree's
-# images): PGSQL, an install as build.py --stage lays it out (bin, share, lib), with the
-# regression tests' files from the fork's own tree (src/test/regress), as /mnt/a/pg on a test
-# disk, and c4/tests/pg-run.sh run there by ash: initdb, the server, psql, regression batch A,
-# a short pgbench. Passes when each step does and every regression test is ok. Run from c4's
+# images): PGSQL, an install as build.py --stage lays it out (bin, share, lib), as /mnt/a/pg
+# on a test disk, or with PGSQL "disk" the images' own /usr/pgsql; the regression tests' files
+# from the fork's own tree (src/test/regress) on the test disk; and c4/tests/pg-run.sh run
+# there by ash: initdb, the server, psql, regression batch A, a short pgbench. Passes when each step does and every regression test is ok. Run from c4's
 # root; WORK is a scratch folder, left with out.txt (and without its disk) at the end.
 # PG_IMAGES: the images (src/c4bb/images); PG_LIBC: a libc.c4s put over the images' /lib one
 # first, for a libc not in them yet; PG_TIMEOUT, PG_MEM: the run's limit and memory.
@@ -14,7 +14,8 @@ T=$(dirname $0)
 R=$T/../../src/test/regress
 fail=0
 rm -rf $W && mkdir -p $W/disk/pg/regress
-cp -a $PGSQL/bin $PGSQL/share $PGSQL/lib $W/disk/pg/
+if [ "$PGSQL" = disk ]; then echo /usr/pgsql > $W/disk/pgroot
+else cp -a $PGSQL/bin $PGSQL/share $PGSQL/lib $W/disk/pg/; echo /mnt/a/pg > $W/disk/pgroot; fi
 cp -a $R/sql $R/expected $R/data $R/parallel_schedule $R/resultmap $W/disk/pg/regress/
 cp $T/pg-run.sh $W/disk/run.sh
 L=

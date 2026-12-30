@@ -6,7 +6,11 @@
 #
 #   python3 -I ports/postgres/c4/build.py --src ports/postgres --work .postgres/gcc \
 #       --compiler gcc --cc "c4-elf-gcc -Os ..." --rlink ./c4rlink32 --libc LIBC.c4s \
-#       [--libgcc DIR] [--jobs N] [--stage DIR]
+#       [--libgcc DIR] [--jobs N] [--stage DIR] [--steps all|compile|link]
+#
+# --steps: all (the default); compile, the tree and the units alone, which need no libc (c4's
+# c4bb-images builds them before it has made the libc: PORT_OBJS); link, the programs and the
+# stage from those objects (c4-images.sh, against the images' libc).
 #
 # The tree it compiles is WORK/src: PostgreSQL's sources as links, with C4IX's configure
 # headers (c4/config), the files a build generates with perl, bison and flex (c4/gen, the
@@ -21,11 +25,16 @@ ap.add_argument('--work', required=True)
 ap.add_argument('--compiler', choices=('gcc', 'c4lc'), required=True)
 ap.add_argument('--cc', required=True)
 ap.add_argument('--rlink', required=True)
-ap.add_argument('--libc', required=True)
+ap.add_argument('--libc', default='')
 ap.add_argument('--libgcc', default='')
 ap.add_argument('--jobs', type=int, default=os.cpu_count() or 2)
 ap.add_argument('--stage', default='')
+ap.add_argument('--steps', choices=('all', 'compile', 'link'), default='all')
 a = ap.parse_args()
+COMPILE = a.steps in ('all', 'compile')
+LINK = a.steps in ('all', 'link')
+if LINK and not a.libc:
+    ap.error('--libc is needed to link')
 
 SRC = os.path.abspath(a.src)
 W = os.path.abspath(a.work)
@@ -54,27 +63,28 @@ def put(rel, frm):
         os.remove(dst)
     shutil.copyfile(frm, dst)
 
-shutil.rmtree(T, ignore_errors=True)
-for root, dirs, files in os.walk(SRC):
-    rel = os.path.relpath(root, SRC)
-    if rel == '.':
-        dirs[:] = [d for d in dirs if d not in ('.git', 'c4')]
-    os.makedirs(os.path.join(T, rel), exist_ok=True)
-    for f in files:
-        if rel == '.' and f in ('c4.mk', 'c4-images.sh', 'c4ix.vfs.txt'):
-            continue
-        os.symlink(os.path.join(root, f), os.path.join(T, rel, f))
-for top in ('gen', 'config'):
-    base = os.path.join(C4, top)
-    for root, _, files in os.walk(base):
+def make_tree():
+    shutil.rmtree(T, ignore_errors=True)
+    for root, dirs, files in os.walk(SRC):
+        rel = os.path.relpath(root, SRC)
+        if rel == '.':
+            dirs[:] = [d for d in dirs if d not in ('.git', 'c4')]
+        os.makedirs(os.path.join(T, rel), exist_ok=True)
         for f in files:
-            put(os.path.relpath(os.path.join(root, f), base), os.path.join(root, f))
-for dst, frm in LINKS.items():
-    put(dst, os.path.join(T, frm))
-# version()'s "compiled by": C4IX's configure ran with CC=c99; this build's compiler
-pc = os.path.join(T, 'src/include/pg_config.h')
-s = open(pc).read().replace('compiled by c99,', 'compiled by %s,' % {'gcc': 'gcc (c4-elf)', 'c4lc': 'c4lc'}[a.compiler])
-open(pc, 'w').write(s)
+            if rel == '.' and f in ('c4.mk', 'c4-images.sh', 'c4ix.vfs.txt'):
+                continue
+            os.symlink(os.path.join(root, f), os.path.join(T, rel, f))
+    for top in ('gen', 'config'):
+        base = os.path.join(C4, top)
+        for root, _, files in os.walk(base):
+            for f in files:
+                put(os.path.relpath(os.path.join(root, f), base), os.path.join(root, f))
+    for dst, frm in LINKS.items():
+        put(dst, os.path.join(T, frm))
+    # version()'s "compiled by": C4IX's configure ran with CC=c99; this build's compiler
+    pc = os.path.join(T, 'src/include/pg_config.h')
+    s = open(pc).read().replace('compiled by c99,', 'compiled by %s,' % {'gcc': 'gcc (c4-elf)', 'c4lc': 'c4lc'}[a.compiler])
+    open(pc, 'w').write(s)
 
 # ---- the units ---------------------------------------------------------------------------
 # pg_config's report of the build (src/common/config_info.c's VAL_*): this one's
@@ -102,22 +112,26 @@ def compile_one(row):
     return out, None
 
 rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(C4, 'plan', 'units.tsv')) if l.strip()]
-# libpq's three exported encoding names, and the modules folded into postgres
-extra = [['c4/pqexp.o', '.', os.path.join(C4, 'pqexp.c'), '-I', 'src/include']]
-subprocess.run([sys.executable, '-I', os.path.join(C4, 'mkdltab.py'), T, os.path.join(C4, 'plan'),
-                os.path.join(T, 'c4dltab.c')], check=True, stdout=subprocess.DEVNULL)
-extra.append(['c4/dltab.o', '.', 'c4dltab.c', '-I', 'src/include'])
-shutil.rmtree(O, ignore_errors=True)
 bad = []
-with concurrent.futures.ThreadPoolExecutor(max_workers=a.jobs) as ex:
-    for out, err in ex.map(compile_one, rows + extra):
-        if err:
-            bad.append(out)
-            print('FAIL %s :: %s' % (out, err))
-print('postgres: %d units, %d failed (%s)' % (len(rows) + len(extra), len(bad), a.compiler))
+if COMPILE:
+    make_tree()
+    # libpq's three exported encoding names, and the modules folded into postgres
+    extra = [['c4/pqexp.o', '.', os.path.join(C4, 'pqexp.c'), '-I', 'src/include']]
+    subprocess.run([sys.executable, '-I', os.path.join(C4, 'mkdltab.py'), T, os.path.join(C4, 'plan'),
+                    os.path.join(T, 'c4dltab.c')], check=True, stdout=subprocess.DEVNULL)
+    extra.append(['c4/dltab.o', '.', 'c4dltab.c', '-I', 'src/include'])
+    shutil.rmtree(O, ignore_errors=True)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=a.jobs) as ex:
+        for out, err in ex.map(compile_one, rows + extra):
+            if err:
+                bad.append(out)
+                print('FAIL %s :: %s' % (out, err))
+    print('postgres: %d units, %d failed (%s)' % (len(rows) + len(extra), len(bad), a.compiler))
 
 # ---- the programs ----------------------------------------------------------------------------
 J = json.load(open(os.path.join(C4, 'plan', 'links.json')))
+if not LINK:
+    sys.exit(1 if bad else 0)
 lg = sorted(os.path.join(a.libgcc, f) for f in os.listdir(a.libgcc) if f.endswith('.o')) if a.libgcc else []
 os.makedirs(B, exist_ok=True)
 lbad = []
