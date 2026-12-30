@@ -1126,6 +1126,78 @@
     "src/port/libpgport.a"
    ]
   },
+  "src/bin/scripts/createuser": {
+   "objs": [
+    "src/bin/scripts/createuser.o",
+    "src/bin/scripts/common.o"
+   ],
+   "archives": [
+    "src/fe_utils/libpgfeutils.a",
+    "src/interfaces/libpq/libpq.a",
+    "src/common/libpgcommon.a",
+    "src/port/libpgport.a"
+   ]
+  },
+  "src/bin/scripts/dropdb": {
+   "objs": [
+    "src/bin/scripts/dropdb.o",
+    "src/bin/scripts/common.o"
+   ],
+   "archives": [
+    "src/fe_utils/libpgfeutils.a",
+    "src/interfaces/libpq/libpq.a",
+    "src/common/libpgcommon.a",
+    "src/port/libpgport.a"
+   ]
+  },
+  "src/bin/scripts/dropuser": {
+   "objs": [
+    "src/bin/scripts/dropuser.o",
+    "src/bin/scripts/common.o"
+   ],
+   "archives": [
+    "src/fe_utils/libpgfeutils.a",
+    "src/interfaces/libpq/libpq.a",
+    "src/common/libpgcommon.a",
+    "src/port/libpgport.a"
+   ]
+  },
+  "src/bin/scripts/clusterdb": {
+   "objs": [
+    "src/bin/scripts/clusterdb.o",
+    "src/bin/scripts/common.o"
+   ],
+   "archives": [
+    "src/fe_utils/libpgfeutils.a",
+    "src/interfaces/libpq/libpq.a",
+    "src/common/libpgcommon.a",
+    "src/port/libpgport.a"
+   ]
+  },
+  "src/bin/scripts/vacuumdb": {
+   "objs": [
+    "src/bin/scripts/vacuumdb.o",
+    "src/bin/scripts/common.o"
+   ],
+   "archives": [
+    "src/fe_utils/libpgfeutils.a",
+    "src/interfaces/libpq/libpq.a",
+    "src/common/libpgcommon.a",
+    "src/port/libpgport.a"
+   ]
+  },
+  "src/bin/scripts/reindexdb": {
+   "objs": [
+    "src/bin/scripts/reindexdb.o",
+    "src/bin/scripts/common.o"
+   ],
+   "archives": [
+    "src/fe_utils/libpgfeutils.a",
+    "src/interfaces/libpq/libpq.a",
+    "src/common/libpgcommon.a",
+    "src/port/libpgport.a"
+   ]
+  },
   "src/bin/scripts/pg_isready": {
    "objs": [
     "src/bin/scripts/pg_isready.o",

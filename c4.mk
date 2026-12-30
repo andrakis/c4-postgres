@@ -5,8 +5,8 @@
 #
 # PostgreSQL 17.12 for 32-bit C4IX (c4/README.md): c4/build.py replays the
 # release's own build (c4/plan) with C4IX's configure answers (c4/config) and
-# the files the host's build generates (c4/gen), compiles its 1,067 units and
-# links its 9 programs against the images' libc. It is a package, which a
+# the files the host's build generates (c4/gen), compiles its 1,073 units and
+# links its 15 programs against the images' libc. It is a package, which a
 # system installs when it asks (pkg install postgres), and no part of the disk
 # or the CD: make postgres-built lays out /usr/pgsql in
 # .c4pc/built/postgres/ix32 (mkpkg's tree:, c4's pkgs/postgres.txt), by hand

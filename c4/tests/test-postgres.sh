@@ -29,11 +29,11 @@ timeout -k 5 ${PG_TIMEOUT:-3600} ./c4pc-host --mmu -m ${PG_MEM:-512} -d $I/disk 
 echo "  ---   postgres: c4pc-host ${PIPESTATUS[0]}, $(( $(date +%s) - t0 )) s"
 rm -f $W/disk.img
 grep '^PG ' $W/out.txt
-for s in initdb start regress pgbench-init pgbench stop; do
+for s in initdb start regress pgbench-init pgbench scripts stop; do
   grep -q "^PG $s rc=0" $W/out.txt || { echo "  FAIL  postgres: $s"; fail=1; }
 done
 n=$(grep -c '^PG regress: ok' $W/out.txt); bad=$(grep -c '^PG regress: not ok' $W/out.txt)
 [ "$n" -ge 21 ] && [ "$bad" = 0 ] || { echo "  FAIL  postgres: regression batch A, $n ok, $bad not"; fail=1; }
 grep -n 'c4ix: task.*\(fault\|killed\)\|panic' $W/out.txt | head -5
-[ $fail = 0 ] && echo "  ok    postgres: initdb, server, psql, batch A ($n ok), pgbench"
+[ $fail = 0 ] && echo "  ok    postgres: initdb, server, psql, batch A ($n ok), pgbench, createuser to dropuser"
 exit $fail

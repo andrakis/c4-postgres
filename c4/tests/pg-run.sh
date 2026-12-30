@@ -2,7 +2,7 @@
 # pg-run.sh -- run by C4IX's ash as root from the test disk (test-postgres.sh): the
 # PostgreSQL install at /mnt/a/pgroot's path (/usr/pgsql, the disk's, or /mnt/a/pg). A user
 # to run the server, initdb, the server on 127.0.0.1, psql, regression batch A (the tests in
-# /mnt/a/tests.txt), a short pgbench, and a stop.
+# /mnt/a/tests.txt), a short pgbench, the client programs of src/bin/scripts, and a stop.
 # Each step's line starts with "PG " for the host to read.
 R=$(cat /mnt/a/pgroot 2>/dev/null || echo /mnt/a/pg)
 B=$R/bin
@@ -28,5 +28,11 @@ echo "PG pgbench-init rc=$?"
 P "pgbench $Q -c 1 -T 20 bench" > /mnt/a/pglog/bench2.out 2>&1
 echo "PG pgbench rc=$?"
 grep -E "^tps|transactions actually processed|failed" /mnt/a/pglog/bench2.out | sed 's/^/PG pgbench: /'
+# src/bin/scripts: a role and its database made, maintained and dropped by them
+P "createuser $Q -d tester && createdb $Q -O tester tdb && psql $Q -d tdb -X -At -c 'create table t (a int primary key); insert into t values (1), (2)' \
+   && clusterdb $Q -d tdb && vacuumdb $Q -d tdb -z && reindexdb $Q -d tdb && dropdb $Q tdb && dropuser $Q tester \
+   && psql $Q -d postgres -X -At -c \"select count(*) from pg_roles where rolname = 'tester'\"" > /mnt/a/pglog/scripts.out 2>&1
+echo "PG scripts rc=$?"
+grep -v '^vacuumdb: \|^reindexdb: \|^clusterdb: ' /mnt/a/pglog/scripts.out | sed 's/^/PG scripts: /' | tail -4
 P "pg_ctl -D /mnt/a/pgdata -w -t 600 -m fast stop" > /dev/null 2>&1
 echo "PG stop rc=$?"

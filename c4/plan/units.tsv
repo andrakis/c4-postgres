@@ -873,9 +873,15 @@ src/bin/psql/startup.o	src/bin/psql	startup.c	-I	.	-I	.	-I	../../../src/interfac
 src/bin/psql/stringutils.o	src/bin/psql	stringutils.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
 src/bin/psql/tab-complete.o	src/bin/psql	tab-complete.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
 src/bin/psql/variables.o	src/bin/psql	variables.c	-I	.	-I	.	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/scripts/clusterdb.o	src/bin/scripts	clusterdb.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
 src/bin/scripts/common.o	src/bin/scripts	common.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
 src/bin/scripts/createdb.o	src/bin/scripts	createdb.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/scripts/createuser.o	src/bin/scripts	createuser.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/scripts/dropdb.o	src/bin/scripts	dropdb.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/scripts/dropuser.o	src/bin/scripts	dropuser.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
 src/bin/scripts/pg_isready.o	src/bin/scripts	pg_isready.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/scripts/reindexdb.o	src/bin/scripts	reindexdb.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
+src/bin/scripts/vacuumdb.o	src/bin/scripts	vacuumdb.c	-I	../../../src/interfaces/libpq	-I	../../../src/include	-D	_GNU_SOURCE
 src/common/archive.o	src/common	archive.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS
 src/common/archive_srv.o	src/common	archive.c	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "
 src/common/base64.o	src/common	base64.c	-D	FRONTEND	-I	.	-I	../../src/common	-I	../../src/include	-D	_GNU_SOURCE	-D	VAL_CC="@VAL_CC@"	-D	VAL_CPPFLAGS="-D_GNU_SOURCE"	-D	VAL_CFLAGS="@VAL_CFLAGS@"	-D	VAL_CFLAGS_SL=""	-D	VAL_LDFLAGS="@VAL_LDFLAGS@"	-D	VAL_LDFLAGS_EX=""	-D	VAL_LDFLAGS_SL=""	-D	VAL_LIBS="-lpgcommon -lpgport -lm "	-D	USE_PRIVATE_ENCODING_FUNCS

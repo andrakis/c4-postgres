@@ -6,7 +6,8 @@ top on the branch `c4`. PostgreSQL is under the PostgreSQL Licence (`COPYRIGHT`)
 
 C4IX is the Unix-like system of C4, a small virtual machine and the
 operating systems around it. This port builds PostgreSQL's server, `initdb`, `pg_ctl`, `psql`,
-`pgbench`, `pg_regress`, `pg_basebackup`, `createdb` and `pg_isready` for 32-bit C4IX, with gcc's C4
+`pgbench`, `pg_regress`, `pg_basebackup`, and src/bin/scripts's `createdb`, `createuser`, `dropdb`,
+`dropuser`, `clusterdb`, `vacuumdb`, `reindexdb` and `pg_isready` for 32-bit C4IX, with gcc's C4
 target (C4's plan-gccpkg: the default), or with C4's own compiler c4lc.
 
 ## What is here
@@ -29,7 +30,7 @@ disk or the CD: the server and its tools in `/usr/pgsql/bin`, its licence in `/u
 
 ## Results (2026-12-30, gcc -Os)
 
-All 1,067 units and the nine programs build; `postgres` is 30.9 MB. In 32-bit C4IX, `initdb`, the
+All 1,073 units and the 15 programs build; `postgres` is 30.9 MB. In 32-bit C4IX, `initdb`, the
 server, `psql` and all 21 tests of regression batch A pass, and `pgbench` runs with no failed
 transactions.
 
