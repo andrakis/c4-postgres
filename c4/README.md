@@ -8,7 +8,9 @@ C4IX is the Unix-like system of C4, a small virtual machine and the
 operating systems around it. This port builds PostgreSQL's server, `initdb`, `pg_ctl`, `psql`,
 `pgbench`, `pg_regress`, `pg_basebackup`, and src/bin/scripts's `createdb`, `createuser`, `dropdb`,
 `dropuser`, `clusterdb`, `vacuumdb`, `reindexdb` and `pg_isready` for 32-bit C4IX, with gcc's C4
-target (C4's plan-gccpkg: the default), or with C4's own compiler c4lc.
+target by default (C4's plan-gccpkg): [andrakis/c4-gcc](https://github.com/andrakis/c4-gcc), branch `c4`, built by its
+`c4/build.sh` as its `c4/README.md` explains, which C4's Makefile finds as `C4_GCC`
+(`c4-elf-gcc`). `PG_COMPILER=c4lc` builds it with C4's own compiler c4lc instead, with no gcc.
 
 ## What is here
 
